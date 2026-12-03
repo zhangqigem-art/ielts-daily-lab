@@ -240,6 +240,15 @@ git push -u origin main
 
 日常提交（每生成一天就一条，历史按天可读）：
 
+**网络**：这台机器访问 GitHub 走本地代理 `127.0.0.1:52562`（系统代理是开着的，但 git 不读系统代理，直连会 `Recv failure: Connection was reset`）。已经写进仓库级配置：
+
+```powershell
+git config http.proxy  http://127.0.0.1:52562
+git config https.proxy http://127.0.0.1:52562
+```
+
+代理端口每次启动客户端都可能变，报 `Failed to connect to github.com port 443` 时先 `curl.exe -x http://127.0.0.1:52562 https://github.com` 验证端口，再改上面两行。
+
 ```powershell
 git add day03; git commit -m "Day 03: What Sleep Does to Memory（睡眠与记忆）"
 git push
