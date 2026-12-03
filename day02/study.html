@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day02 · IELTS 精读听力</title>
+<style>
+:root{
+  --paper:#f7f3ec; --card:#fffdf9; --ink:#1f1c18; --mid:#5d554b; --faint:#8d8478;
+  --line:#e2d9cb; --accent:#9d4b2c; --accent-soft:#f2e4d9;
+  --serif:"Georgia","Iowan Old Style","Songti SC","Times New Roman",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 120px}
+header.top{padding:52px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-family:var(--serif);font-size:1.95rem;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--mid);font-size:.9rem;margin:0;line-height:2.05}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;letter-spacing:.06em}
+nav a{color:var(--faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{font-family:var(--serif);font-size:1.28rem;margin:56px 0 18px;padding-bottom:10px;
+  border-bottom:1px solid var(--line)}
+h3{font-size:.95rem;margin:28px 0 10px;color:var(--accent);letter-spacing:.04em}
+h4{font-size:.9rem;margin:26px 0 10px;color:var(--mid);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 16px;font-size:1rem}
+.article{font-family:var(--serif);font-size:1.085rem;line-height:1.95;margin-top:26px}
+.plabel{font-family:var(--sans);font-size:.72rem;font-weight:700;color:#fff;background:var(--accent);
+  width:22px;height:22px;line-height:22px;text-align:center;border-radius:3px;margin:34px 0 -4px}
+.para{margin-bottom:14px}
+.para:hover{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 65%)}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--card);border-left:3px solid var(--accent);
+  color:var(--mid);font-size:.92rem;border-radius:0 4px 4px 0}
+code{background:#efe8dc;padding:1px 5px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.89rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f1e9dd;font-weight:600;color:var(--mid);white-space:nowrap}
+ul,ol{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px;font-size:.97rem}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks li{margin-bottom:12px}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:.97rem}
+ul.tasks input{margin-top:6px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+ul.tasks input:checked+span{color:var(--faint);text-decoration:line-through}
+.player{position:sticky;top:0;z-index:9;background:rgba(247,243,236,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.player .wrap{padding-bottom:0;max-width:none}
+.tracks{display:flex;gap:12px;row-gap:10px;flex-wrap:wrap;align-items:center}
+.track{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 12px}
+.track span{font-size:.76rem;color:var(--mid);white-space:nowrap}
+.track b{font-size:.78rem;font-weight:600;white-space:nowrap}
+audio{height:30px;width:180px;flex:none}
+.answers{display:none}
+.answers.on{display:block}
+/* ---- 答案模式：原文下方补中文 + 抄写/默写框 ---- */
+.zh,.zhread,.copy{display:none}
+body.showzh .zh{display:block;margin:-2px 0 14px;padding:10px 14px;background:var(--card);
+  border-left:2px solid var(--accent-soft);color:var(--mid);font-family:var(--sans);
+  font-size:.93rem;line-height:1.85;border-radius:0 3px 3px 0}
+body.showzh .zhread{display:block;margin:-6px 0 18px;color:var(--faint);font-size:.82rem;
+  line-height:1.75}
+body.showzh .zhread b{color:var(--accent);font-weight:600;margin-right:8px;letter-spacing:.08em}
+body.showzh .copy{display:block;margin:0 0 26px}
+.copy summary{cursor:pointer;font-size:.82rem;color:var(--faint);letter-spacing:.04em;
+  list-style:none;padding:5px 0}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary::before{content:"▸ ";color:var(--accent)}
+.copy[open] summary::before{content:"▾ "}
+.copy summary:hover{color:var(--accent)}
+.copy textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;font-family:var(--serif);
+  font-size:1rem;line-height:2.05;color:var(--ink);border:1px solid var(--line);border-radius:4px;
+  resize:vertical;min-height:132px;
+  background:repeating-linear-gradient(var(--card) 0 40px,var(--line) 40px 41px)}
+.copy textarea:focus{outline:none;border-color:var(--accent)}
+.copy-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;
+  font-size:.74rem;color:var(--faint)}
+.copy-clr{border:1px solid var(--line);background:transparent;color:var(--faint);border-radius:999px;
+  padding:3px 12px;font-size:.74rem;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.copy-clr:hover{color:var(--accent);border-color:var(--accent)}
+.toggle{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:12px 20px;font-size:.85rem;letter-spacing:.04em;cursor:pointer;
+  box-shadow:0 6px 20px rgba(157,75,44,.28);font-family:var(--sans)}
+.toggle:hover{background:#863d22}
+/* ---- 第一遍做题倒计时 ---- */
+.timer{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 15px;
+  transition:border-color .25s,background .25s}
+.t-clock{font-family:var(--serif);font-size:1.06rem;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;min-width:60px;text-align:center}
+.timer.warn{border-color:#d9a273;background:#fdf5ec}
+.timer.warn .t-clock{color:#b3541e}
+.timer.done{border-color:#b23a2e;background:#fbeeec;animation:tick-pulse 1.05s ease-in-out 2}
+.timer.done .t-clock{color:#b23a2e}
+@keyframes tick-pulse{50%{transform:scale(1.035)}}
+.t-btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.78rem;letter-spacing:.03em;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.t-btn:hover{background:#863d22}
+.t-btn.ghost{background:transparent;color:var(--faint);border:1px solid var(--line);padding:5px 12px}
+.t-btn.ghost:hover{color:var(--accent);border-color:var(--accent);background:transparent}
+.t-hint{font-size:.72rem;color:var(--faint);white-space:nowrap;padding-right:2px}
+@media (max-width:700px){.track audio{width:132px}h1{font-size:1.5rem}.article{font-size:1rem}
+  .t-hint{display:none}.timer{margin-left:0;width:100%;justify-content:space-between}}
+@media print{.toggle,.player,nav,.copy{display:none}.answers{display:block}
+  body.showzh .zh,body.showzh .zhread{display:block}}
+</style></head>
+<body data-day="day02">
+<div class="player"><div class="wrap"><div class="tracks"><div class="track"><b>正常语速</b><audio controls preload="none" src="audio/day02_listen.mp3"></audio><span>盲听 + 精听</span></div><div class="track"><b>慢速</b><audio controls preload="none" src="audio/day02_slow.mp3"></audio><span>跟读 / 听写</span></div><div class="track"><b>词块</b><audio controls preload="none" src="audio/day02_vocab.mp3"></audio><span>跟读记忆</span></div><div class="timer" id="tWrap" data-limit="1200" title="快捷键 T：开始 / 暂停"><span class="t-clock" id="tClock">20:00</span><button class="t-btn" id="tGo">开始</button><button class="t-btn ghost" id="tReset">重置</button><span class="t-hint" id="tHint">第一遍限时做题</span></div></div></div></div>
+<div class="wrap">
+<header class="top">
+<h1>Day 02 · Rooftops Against the Heat</h1><p class="lede"><strong>雅思学术类 · 30 日精读听力计划 · 第 2 天</strong><br>题材：城市 / 环境 / 公共政策　｜　题型：段落信息匹配 + 句子填空 + 单选<br>建议用时 100 分钟（做题 20 分钟 + 精读与跟读 80 分钟）</p>
+<nav><a href="#article">文章</a><a href="#questions">做题</a><a href="#answers">解析</a>
+<a href="#vocab">词块</a><a href="#patterns">句型</a><a href="#output">今日输出</a></nav>
+</header>
+<main>
+<article class="article" id="article"><h3 class="plabel">A</h3><p class="para">At three in the morning on 4 August 2021, the centre of Athens was still above 30°C. Tatoi, a suburb twelve kilometres north, had fallen to 24°C. That gap — six degrees on the same night — is the urban heat island in its purest form: a city holding on to the warmth it absorbed all day and releasing it slowly after the surrounding countryside has cooled. The effect is not confined to Mediterranean summers. Measurements in London, Seoul and Phoenix show the same pattern, strongest not at midday but at night, when the stored heat of asphalt, brick and concrete has nowhere to go. Excess deaths in heatwaves cluster, epidemiologists note, in dense districts with little shade, where the poorest residents are least able to leave.</p><div class="zh">2021 年 8 月 4 日凌晨三点，雅典市中心的气温仍在 30°C 以上；往北十二公里的郊区塔托伊已经降到 24°C。同一个夜晚、六度之差——这就是最纯粹形式的城市热岛：城市把白天吸收的热量留住，等周边乡野凉下来之后，再慢慢把它释放出去。这种效应并不限于地中海式的夏天。伦敦、首尔和凤凰城的测量显示了同样的规律：它在夜间最强，不在正午——那时沥青、砖和混凝土里储存的热无处可去。流行病学家指出，热浪期间的超额死亡集中在树荫稀少的高密度街区，而那里最贫困的居民最没有能力离开。</div><p class="zhread"><b>导读</b>用&quot;同一个夜晚、两点相差六度&quot;的具体场景立起热岛的定义，再把它从地中海推到全球、从正午推到夜间，最后落到健康与公平——物理现象和社会后果被绑在同一段里。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="A" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">B</h3><p class="para">Three properties of the built environment produce the effect. The first is albedo, the share of sunlight a surface reflects: fresh asphalt reflects perhaps five per cent, dry grass about twenty-five. The second is thermal mass — the capacity of masonry to absorb heat and release it hours later. The third is the loss of evapotranspiration, by which plants release water vapour and cool the air; a mature tree can do the work of several air-conditioning units. Streets laid out as deep canyons make matters worse by trapping radiation between façades and blocking the wind. Researchers express the result as an index: the difference between a fixed urban station and a rural one, or, increasingly, satellite sensors that map land-surface temperature block by block.</p><div class="zh">建成环境有三个属性造成了这一效应。第一是反照率，即表面反射阳光的比例：新铺的沥青也许只反射百分之五，干草约百分之二十五。第二是热质量——砖石吸收热量、数小时后才释放出来的能力。第三是蒸散作用的丧失，即植物释放水汽、冷却空气的过程；一棵成年树的降温效果抵得上好几台空调。街道排布成深谷状，把辐射困在立面之间、挡住风，使情况更糟。研究者用一个指数来表达结果：固定城市站点与乡村站点的读数之差；或者越来越多地依靠卫星传感器，逐街区测量地表温度。</div><p class="zhread"><b>导读</b>机理段，三条并列（反照率、热质量、蒸散作用的丧失）加一条加重因素（街谷），最后交代&quot;怎么量&quot;——为后文&quot;指标不同、结论就不同&quot;埋下伏笔。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="B" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">C</h3><p class="para">Green roofs attack all three at once. A layer of soil and plants shades the waterproof membrane beneath it, so that on a summer afternoon a planted roof may be twenty degrees cooler than a bare one; the plants then transpire and cool the air above them. Monitoring in Basel, where roofs have been required on new buildings since the 1990s, suggests a well-planted roof lowers the air temperature immediately above it by two or three degrees. At street level, however, the gain is far smaller — often a fraction of a degree — because the cooled air disperses before it reaches the pavement. A roof must also carry a load: sixty to a hundred and fifty kilograms per square metre once the soil is wet, which rules out many older buildings, and in dry summers the plants need water cities are reluctant to spare.</p><div class="zh">绿色屋顶同时对这三个属性下手。一层土壤与植物遮住下方的防水膜，因此夏日午后，种植屋顶可能比裸露屋顶低二十度；植物随后蒸腾，冷却其上方的空气。巴塞尔自 1990 年代起就要求新建建筑做屋顶绿化，当地的监测显示，绿化良好的屋顶能把紧邻其上方的气温降低两三度。然而在街道层面，收益小得多——往往只有零点几度——因为被冷却的空气在到达人行道之前就散掉了。屋顶还必须承重：土壤湿透后每平方米六十到一百五十公斤，许多老建筑因此出局；而在干旱的夏天，植物需要水，城市并不愿意匀出这份水。</div><p class="zhread"><b>导读</b>先讲它为什么有效（遮阳＋蒸腾），再用巴塞尔的实测给数字；紧接着一个 however 把&quot;屋顶降温&quot;和&quot;街道降温&quot;劈开——这是本篇最爱考的一层区分；最后用承重与用水点出成本。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="C" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">D</h3><p class="para">Cheaper options exist. Painting a roof white raises its albedo to seventy or eighty per cent, and Ahmedabad, in western India, made cool roofs part of its heat action plan after a 2010 heatwave killed more than a thousand people; the coating costs a fraction of a green roof and requires no structural work. Yet reflectivity has costs of its own: glare, a penalty in winter, and declining performance once dust settles. Green roofs offer other returns — stormwater retention of fifty to seventy per cent, habitat, and a longer life for the membrane beneath. The two compete for the same surface, and so does solar power. Which option wins depends less on physics than on who owns the building and who pays the bill.</p><div class="zh">更便宜的方案是有的。把屋顶刷白可以把它的反照率提高到百分之七十到八十；印度西部的艾哈迈达巴德在 2010 年一场致死逾千人的热浪之后，把&quot;凉屋顶&quot;纳入了它的高温行动计划；涂料成本只是绿色屋顶的一小部分，也不需要结构改造。但反射也有自己的代价：眩光、冬季的惩罚，以及表面积灰之后性能下降。绿色屋顶另有回报——滞蓄雨水五成到七成、提供栖息地、让下方的防水膜更耐用。两者在争夺同一片屋面，太阳能板也是。哪种方案胜出，与其说取决于物理，不如说取决于房子归谁、账单由谁付。</div><p class="zhread"><b>导读</b>给出&quot;更便宜的替代方案&quot;（凉屋顶），接着用 Yet 列出它的代价，再用&quot;同一片屋面被三样东西争夺&quot;把讨论从技术推向产权与成本分摊——这是全文立场的转折点。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="D" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">E</h3><p class="para">Policy has begun to move. Singapore requires greenery on new developments, several German cities tie grants to the load a roof can bear, and Medellín planted corridors of trees along its roads, recording falls of two degrees in the shaded streets. None of this is sufficient on its own. A roof cools a roof; a street needs shade at eye level, and a city needs to stop building the kind of dense, dark, unshaded blocks that create the problem. The honest conclusion is that the heat island is not a technical failure to be fixed with a single product, but a design problem that appears in the poorest districts first — which is why the most revealing measurement may be not the temperature of the air, but of who is able to escape it.</p><div class="zh">政策已经开始松动。新加坡要求新开发项目必须有绿化，德国若干城市把补贴与屋顶可承受的荷载挂钩，麦德林沿着道路种出成排的树廊，并在有遮蔽的街道上实测到两度的降温。这些单独来看都不够。屋顶只能给屋顶降温；街道需要齐眼高的遮荫；城市还需要停止建造那种致密、昏暗、无遮荫的街区——正是这类街区造成了问题。诚实的结论是：热岛不是靠单一产品就能修好的技术故障，而是一个最先出现在最贫困街区的设计问题——这也是为什么最有揭示力的测量，也许不是空气的温度，而是谁能逃离这份热。</div><p class="zhread"><b>导读</b>结尾段：三个政策例子（强制要求、补贴、树廊）→ 转折&quot;单独看都不够&quot;→ 立论（设计问题，不是产品问题）→ 用&quot;该测谁，而不是测几度&quot;收束，把全文从物理拉回公平。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="E" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h2 id="questions">题目 Questions</h2><blockquote>限时 20 分钟，一次做完，不要查词。做完再看答案。</blockquote><h4>Questions 1–5　段落信息匹配</h4><p>Reading Passage 1 has five paragraphs, <strong>A–E</strong>.</p><p>Which paragraph contains the following information? Write the correct letter, <strong>A–E</strong>, in boxes 1–5.</p><p><strong>NB</strong> You may use any letter more than once.</p><ol><li>the proportion of sunlight reflected by a newly laid road surface　____</li><li>a heatwave which led a city to adopt a cheaper cooling measure　____</li><li>the amount of rainwater that planting on a roof can hold back　____</li><li>the weight that soil and plants add to a roof　____</li><li>evidence that lines of trees along streets lowered local temperatures　____</li></ol><h4>Questions 6–9　句子填空</h4><p>Complete the sentences below. Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><ol><li>Six degrees between the city centre and a northern suburb is described as the heat island in its ______ form.</li><li>A mature tree can provide as much cooling as several ______ .</li><li>Basel has required green roofs on new buildings since the ______ .</li><li>In Medellín, corridors of trees produced temperature falls of ______ in shaded streets.</li></ol><h4>Questions 10–13　单项选择</h4><ol><li>According to paragraph B, why are satellite sensors increasingly used?</li></ol><p><strong>A</strong> They measure air temperature more accurately than stations do. <strong>B</strong> They have replaced fixed stations in most cities. <strong>C</strong> They can forecast heatwaves several days ahead. <strong>D</strong> They reveal differences between individual blocks.</p><ol><li>What does the writer say about the street-level effect of green roofs?</li></ol><p><strong>A</strong> It is greater than researchers expected. <strong>B</strong> It is much smaller than the cooling just above the roof. <strong>C</strong> It depends on the colour of the plants chosen. <strong>D</strong> It occurs only during the night.</p><ol><li>Why is Ahmedabad mentioned in paragraph D?</li></ol><p><strong>A</strong> to show that white roofs outperform green ones <strong>B</strong> to show that a cheap measure can follow a disaster quickly <strong>C</strong> to show that green roofs are too expensive for poor cities <strong>D</strong> to show that reflective coatings suit dry climates best</p><ol><li>Which best summarises the writer&#x27;s view in the final paragraph?</li></ol><p><strong>A</strong> Green roofs should be compulsory in every city. <strong>B</strong> No single product can solve a problem of design and of who can escape the heat. <strong>C</strong> Cities should stop constructing dense blocks altogether. <strong>D</strong> Measuring air temperature is now the priority for planners.</p></article>
+</main>
+<div class="answers" id="answers"><h2>答案与解析 Answers</h2><p><strong>1. B　2. D　3. D　4. C　5. E　6. purest　7. air-conditioning units　8. 1990s　9. two degrees　10. D　11. B　12. B　13. B</strong></p><h4>1–5 段落信息匹配</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>为什么对</th></tr><tr><td>1</td><td><strong>B</strong></td><td><em>albedo, the share of sunlight a surface <strong>reflects</strong>: fresh <strong>asphalt</strong> reflects perhaps <strong>five per cent</strong>…</em></td><td>只有 B 段在比较两种地面的反射比例。</td></tr><tr><td>2</td><td><strong>D</strong></td><td><em>Ahmedabad … made <strong>cool roofs</strong> part of its heat action plan after a <strong>2010 heatwave</strong> killed more than a thousand people</em></td><td>一个热浪 → 一个城市 → 采用便宜的降温手段（白屋顶）。</td></tr><tr><td>3</td><td><strong>D</strong></td><td><em><strong>stormwater retention</strong> of <strong>fifty to seventy per cent</strong></em></td><td>数字出现在 D 段，且明确是&quot;滞蓄雨水&quot;。</td></tr><tr><td>4</td><td><strong>C</strong></td><td><em>A roof also has to <strong>carry a load</strong>: <strong>sixty to a hundred and fifty kilograms</strong> per square metre once the soil is wet</em></td><td>重量/荷载只在 C 段。</td></tr><tr><td>5</td><td><strong>E</strong></td><td><em>Medellín <strong>planted corridors of trees</strong> … <strong>recording falls of two degrees</strong> in the shaded streets</em></td><td>街道行道树 + 实测降温，E 段。</td></tr></table></div><p><strong>干扰项为什么错</strong>：A 段只讲热岛现象与健康后果，没有任何&quot;某种措施&quot;；B 段讲机理与测量，没有政策；C 段的 2–3 度是<strong>屋顶上方</strong>气温，不是街道行道树。段落信息匹配最容易错在&quot;看到数字就选&quot;，务必先看数字<strong>修饰谁</strong>。</p><h4>6–9 句子填空</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th></tr><tr><td>6</td><td><strong>purest</strong></td><td><em>the urban heat island in its <strong>purest</strong> form</em></td></tr><tr><td>7</td><td><strong>air-conditioning units</strong></td><td><em>a mature tree can do the work of several <strong>air-conditioning units</strong></em></td></tr><tr><td>8</td><td><strong>1990s</strong></td><td><em>Basel, where roofs have been required on new buildings since the <strong>1990s</strong></em></td></tr><tr><td>9</td><td><strong>two degrees</strong></td><td><em>recording falls of <strong>two degrees</strong> in the shaded streets</em></td></tr></table></div><blockquote>句子填空三件事：① 先定词性（6 形容词、7 名词复数、8 时间名词、9 数量）；② 用<strong>空前后的词</strong>去原文找同义配对（<em>weight</em> ↔ <em>carry a load</em>、<em>lowered temperatures</em> ↔ <em>recording falls of</em>）；③ 照抄原词，<code>1990s</code> 的 s 不能丢，<code>two degrees</code> 不能写成 <code>2 degree</code>。</blockquote><h4>10–13 单项选择</h4><p><strong>10. D</strong>　定位：<em>satellite sensors that map land-surface temperature <strong>block by block</strong></em>。&quot;block by block&quot; 正是&quot;逐街区&quot;的差异，对应 D。A 错：卫星测的是地表温度（land-surface），不是气温；B 文中只说 <em>increasingly</em>，没说取代；C 没说预报。</p><p><strong>11. B</strong>　定位：<em>At street level, however, the gain is far <strong>smaller</strong> — often a <strong>fraction of a degree</strong> — because the cooled air disperses before it reaches the pavement.</em> 屋顶上方 2–3 度，街道只有零点几度，即&quot;远小于屋顶上方&quot;。A 与 however 相反；C、D 无据。</p><p><strong>12. B</strong>　定位：<em>after a 2010 heatwave killed more than a thousand people; the coating costs <strong>a fraction of</strong> a green roof and requires <strong>no structural work</strong></em>。举例的作用是说明&quot;灾难之后、用很低的成本就能立刻做&quot;。A 文中没有比较两种方案的降温效果；C 说的是&quot;便宜&quot;，与&quot;太贵&quot;相反；D 文中未提&quot;最适合干燥气候&quot;。</p><p><strong>13. B</strong>　定位：<em>not a technical failure to be fixed with a single product, but a <strong>design problem</strong> … which is why the most revealing measurement may be … <strong>who is able to escape it</strong></em>。A 是&quot;every city 强制&quot;，文中只说 <em>Policy has begun to move</em>，且强调&quot;单靠屋顶不够&quot;；C 把 <em>stop building dense blocks</em> 绝对化（原文是 <em>stop building the kind of dense, dark, unshaded blocks</em>）；D 恰好相反——作者说更值得测的是&quot;谁能逃走&quot;。</p><h2>核心词块 Vocabulary</h2><ul class=""><li><strong>heat island</strong> n. 热岛（城市明显高于周边的现象） — <em>The park is a cool island in the middle of the heat island.</em></li><li><strong>albedo</strong> /ælˈbiːdəʊ/ n. 反照率（表面反射太阳光的比例） — <em>A dark roof has a low albedo and heats up quickly.</em></li><li><strong>thermal mass</strong> n. 热质量、蓄热能力 — <em>Stone walls give a building thermal mass, which steadies indoor temperatures.</em></li><li><strong>evapotranspiration</strong> /ɪˌvæpəʊˌtrænspəˈreɪʃn/ n. 蒸散作用 — <em>Irrigation and evapotranspiration keep the valley several degrees cooler.</em></li><li><strong>transpire</strong> /trænˈspaɪə/ v. （植物）蒸腾 — <em>Leaves transpire water vapour throughout the afternoon.</em></li><li><strong>canyon</strong> /ˈkænjən/ n. 峡谷；street canyon 街谷 — <em>Wind rarely reaches the bottom of a narrow street canyon.</em></li><li><strong>façade</strong> /fəˈsɑːd/ n. 建筑立面、外墙 — <em>The façade traps heat and releases it after sunset.</em></li><li><strong>membrane</strong> /ˈmembreɪn/ n. 防水膜、薄膜 — <em>The waterproof membrane lasted longer under the planted roof.</em></li><li><strong>retention</strong> /rɪˈtenʃn/ n. 保持、滞蓄 — <em>Stormwater retention is one of the hidden benefits of a green roof.</em></li><li><strong>reflectivity</strong> /ˌriːflekˈtɪvəti/ n. 反射率 — <em>Reflectivity falls as dust collects on a white surface.</em></li><li><strong>glare</strong> /ɡleə/ n. 眩光、刺眼的光 — <em>Drivers complained about the glare from the coated roof.</em></li><li><strong>disperse</strong> /dɪˈspɜːs/ v. 消散、扩散 — <em>The cooled air disperses long before it reaches the pavement.</em></li></ul><p><strong>文化补充</strong>：<em>urban heat island</em> 这个概念最早由英国气象学家 Luke Howard 在 1810 年代研究伦敦时系统描述，他比较城内外气温后发现市中心常年偏高——两百年前的城市还没有沥青和空调，热岛却已经存在。</p><h2>句型库 Sentence Patterns</h2><p>写作可迁移的 5 个结构（配中译，方便回译练习）：</p><ol><li><strong>The effect is not confined to Mediterranean summers.</strong></li></ol><p>这种效应并不限于地中海式的夏天。→ <code>be confined to</code> 用于&quot;范围比想象更大&quot;，比 <em>also happens in other places</em> 干净得多。</p><ol><li><strong>Three properties of the built environment produce the effect.</strong></li></ol><p>建成环境有三个属性造成了这一效应。→ <code>Three X produce Y</code> 是机理段的万能主题句，后面顺势 the first / the second / the third。</p><ol><li><strong>Streets laid out as deep canyons make matters worse by trapping radiation between façades.</strong></li></ol><p>排成深谷状的街道把辐射困在立面之间，使情况更糟。→ <code>make matters worse by doing X</code> 可用于任何&quot;加重问题&quot;的句子。</p><ol><li><strong>Which option wins depends less on physics than on who owns the building and who pays the bill.</strong></li></ol><p>哪种方案胜出，与其说取决于物理，不如说取决于房子归谁、账单谁付。→ <code>depends less on A than on B</code> 是高分对比句，把技术问题转向制度问题。</p><ol><li><strong>The heat island is not a technical failure to be fixed with a single product, but a design problem that appears in the poorest districts first.</strong></li></ol><p>热岛不是靠单一产品就能修好的技术故障，而是最先出现在最贫困街区的设计问题。→ <code>not A but B</code> + 定语从句，结论段抬高立意时必备。</p><h2>今日输出任务 Output</h2><ul class="tasks"><li class="task"><label><input type="checkbox"> <span><strong>听</strong>：盲听第 1 遍写下 3 个你听到的数字（度数、年份、比例）；第 2 遍补全它们各自修饰什么。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>读</strong>：精读 A–E，用 6 个英文词给每段写主旨；圈出所有 <em>however / yet / but</em> 后的转折信息。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>跟读</strong>：慢速音频逐句 shadowing 3 遍，重点跟 B 段的列举节奏与 D 段的 <em>Yet…</em> 转折。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>说</strong>：用 2 分钟回答 <em>Describe a place you have visited that was very hot.</em>（Part 2），必须用上 <em>albedo / glare / disperse</em> 中的两个，录音回听。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>写</strong>：100 词主体段——<em>Some people think every new building should be required to have a green roof. To what extent do you agree?</em> 至少用上句型 3 和句型 5。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>背</strong>：只背 5 个句型 + 6 个词块；整篇背诵迁移率极低，考场套用会被判 memorised。</span></label></li></ul><blockquote><strong>明天早上 10 分钟复习</strong>：重听慢速音频的 C、D 两段，口头复述&quot;绿色屋顶能做什么、不能做什么&quot;。</blockquote><p><em>说明：本文为雅思风格教学改写文本，文中具体数字与年份仅为阅读训练设置，写作引用时请自行核实来源。</em></p></div>
+</div>
+<button class="toggle" title="展开答案、原文译文与默写框（快捷键 A）">显示答案 ✓</button>
+<script>
+const KEY='ielts30d:'+document.body.dataset.day;
+document.querySelectorAll('ul.tasks input').forEach((el,i)=>{
+  el.checked = localStorage.getItem(KEY+':'+i)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(KEY+':'+i, el.checked?'1':'0'));
+});
+const box=document.querySelector('.answers'), btn=document.querySelector('.toggle');
+function setAns(on){
+  box.classList.toggle('on',on);
+  document.body.classList.toggle('showzh',on);
+  btn.textContent=on?'隐藏答案':'显示答案 ✓';
+  btn.title=on?'收起答案、原文译文与默写框':'展开答案、原文译文与默写框（快捷键 A）';
+}
+btn.addEventListener('click',()=>setAns(!box.classList.contains('on')));
+const typing=el=>el.tagName==='INPUT'||el.tagName==='TEXTAREA';
+document.addEventListener('keydown',e=>{
+  if((e.key==='a'||e.key==='A')&&!typing(e.target)){setAns(!box.classList.contains('on'));}
+});
+
+/* ---- 每段抄写 / 默写框：自动保存 ---- */
+document.querySelectorAll('textarea[data-copy]').forEach(t=>{
+  const k='ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy;
+  try{t.value=localStorage.getItem(k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value);}catch(e){}});
+});
+document.querySelectorAll('.copy-clr').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const t=b.closest('.copy').querySelector('textarea');
+    t.value='';
+    try{localStorage.removeItem('ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy);}catch(e){}
+    t.focus();
+  });
+});
+
+/* ---- 第一遍做题倒计时（快捷键 T） ---- */
+(()=>{
+  const box=document.getElementById('tWrap'); if(!box) return;
+  const limit=(parseInt(box.dataset.limit,10)||1200)*1000;
+  const clock=document.getElementById('tClock'), go=document.getElementById('tGo'),
+        reset=document.getElementById('tReset'), hint=document.getElementById('tHint');
+  const KEY2='ielts30d:timer:'+document.body.dataset.day;
+  let endAt=0, left=limit, running=false, tid=null, beeped=false;
+
+  const fmt=ms=>{const s=Math.max(0,Math.round(ms/1000));
+    return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+
+  function paint(){
+    const ms = running ? endAt-Date.now() : left;
+    clock.textContent=fmt(ms);
+    box.classList.toggle('warn', ms<=300000 && ms>0);
+    box.classList.toggle('done', ms<=0);
+    if(ms<=0 && !beeped){beeped=true; if(running){clearInterval(tid);tid=null;running=false;left=0;
+      go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案';} beep();}
+  }
+  function beep(){
+    try{
+      const C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+      const ctx=new C();
+      [0,0.3,0.6].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value = i===2?1046:880;
+        o.connect(g); g.connect(ctx.destination);
+        const at=ctx.currentTime+t;
+        g.gain.setValueAtTime(0.0001,at);
+        g.gain.exponentialRampToValueAtTime(0.2,at+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001,at+0.26);
+        o.start(at); o.stop(at+0.28);
+      });
+      setTimeout(()=>{try{ctx.close();}catch(e){}},1600);
+    }catch(e){}
+  }
+  function save(){
+    try{localStorage.setItem(KEY2,JSON.stringify({left: running?endAt-Date.now():left, run:running, at:Date.now()}));}catch(e){}
+  }
+  function start(){
+    if(running || left<=0) return;
+    running=true; beeped=false; endAt=Date.now()+left;
+    go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+    clearInterval(tid); tid=setInterval(paint,250); paint(); save();
+  }
+  function pause(){
+    if(!running) return;
+    running=false; left=Math.max(0,endAt-Date.now());
+    clearInterval(tid); tid=null;
+    go.textContent = left>0 ? '继续' : '已结束';
+    hint.textContent = left>0 ? '已暂停 · 按 T 或点继续' : '时间到 · 停笔，对答案';
+    paint(); save();
+  }
+  function restore(){
+    try{
+      const raw=localStorage.getItem(KEY2); if(!raw) return;
+      const s=JSON.parse(raw);
+      if(s.run){
+        const ms=s.left-(Date.now()-s.at);
+        left=Math.max(0,ms);
+        if(left>0){ running=true; beeped=false; endAt=Date.now()+left;
+          go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+          tid=setInterval(paint,250); }
+        else { beeped=true; go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案'; }
+      }else if(typeof s.left==='number'){
+        left=s.left;
+        go.textContent = left<=0 ? '已结束' : (left<limit ? '继续' : '开始');
+        if(left<=0){ beeped=true; hint.textContent='时间到 · 停笔，对答案'; }
+      }
+      paint();
+    }catch(e){}
+  }
+  go.addEventListener('click',()=> running?pause():start());
+  reset.addEventListener('click',()=>{
+    clearInterval(tid); tid=null; running=false; beeped=false; left=limit;
+    go.textContent='开始'; hint.textContent='第一遍限时做题';
+    try{localStorage.removeItem(KEY2);}catch(e){}
+    paint();
+  });
+  document.addEventListener('keydown',e=>{
+    if((e.key==='t'||e.key==='T') && !typing(e.target) && !e.metaKey && !e.ctrlKey){
+      running?pause():start();
+    }
+  });
+  paint(); restore();
+})();
+</script>
+</body></html>
