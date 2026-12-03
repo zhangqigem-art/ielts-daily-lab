@@ -45,7 +45,7 @@ translation.md ─────────────┘                    只
 ### 三条命令（改动任意一天的内容后重跑）
 
 ```powershell
-$p = "D:\笔记\IELTS\ielts-30d"
+$p = "D:\笔记\IELTS\ielts-daily-lab"
 $env:PYTHONPATH = "$p\tools\pylib"
 
 python "$p\tools\make_audio.py" "$p\day03\lesson.md" --outdir "$p\day03\audio"
@@ -132,10 +132,10 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 
 ## 五、目录结构
 
-目录名 `ielts-30d` 是历史遗留（当初只规划了 30 天），**不影响扩展**：三个脚本都只吃命令行参数，按 `dayNN` 目录名找素材。想改名随时可以，只需同步改 README 里的路径与定时任务里的绝对路径。
+目录名 `ielts-daily-lab`（2026-12-03 由 `ielts-30d` 改名而来，因为计划不再限定 30 天）。三个脚本都只吃命令行参数、按 `dayNN` 目录名找素材，**改名或移动目录都不会破坏任何东西**，只需同步 README 里的路径与 09:00 定时任务里的绝对路径。
 
 ```
-ielts-30d/
+ielts-daily-lab/
 ├─ README.md
 ├─ .gitignore
 ├─ day01/
@@ -230,10 +230,10 @@ ielts-30d/
 
 仓库约 16 MB，其中音频占九成。`.gitignore` 已忽略 `_pages/`、`.build_*/`、`__pycache__/` 这些可重生成的中间产物；音频与 PDF 作为交付物保留入库。`.gitattributes` 把文本统一成 LF，避免 Windows 上整库 CRLF 噪音。
 
-远程：`https://github.com/zhangqigem-art/-`（分支 `main`）。这个仓库名是一个减号，只是当初建仓时的占位；改成 `ielts-daily-lab` 之类的名字后 GitHub 会保留旧地址重定向，本地执行一次 `git remote set-url` 即可：
+远程：`https://github.com/zhangqigem-art/ielts-daily-lab`（分支 `main`）。仓库最初叫 `-`（一个减号，不可搜索），2026-12-03 改了名；GitHub 会保留旧地址重定向，但本地仍要执行一次 set-url：
 
 ```powershell
-cd D:\笔记\IELTS\ielts-30d
+cd D:\笔记\IELTS\ielts-daily-lab
 git remote set-url origin https://github.com/zhangqigem-art/ielts-daily-lab.git
 git push -u origin main
 ```
