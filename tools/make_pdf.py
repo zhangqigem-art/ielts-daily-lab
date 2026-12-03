@@ -277,7 +277,7 @@ def build_docx(lesson, zh, out_path, cn_title=""):
     left_c.width, right_c.width = text_w - Cm(4.6), Cm(4.6)
     lp = left_c.paragraphs[0]
     lp.paragraph_format.space_before = Pt(4)
-    set_run(lp.add_run("IELTS 30 天 · 每天一篇 · 英汉对照"), size=8, color=LIGHT)
+    set_run(lp.add_run("IELTS · 每天一篇 · 英汉对照"), size=8, color=LIGHT)
     rp = right_c.paragraphs[0]
     rp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     rp.paragraph_format.space_before = Pt(4)
@@ -286,7 +286,7 @@ def build_docx(lesson, zh, out_path, cn_title=""):
 
     # ---------- 封面区
     p = para(doc, after=2)
-    set_run(p.add_run("IELTS ACADEMIC  ·  30 天精读精听计划"), size=8.5, color=ACCENT, spacing=1.4)
+    set_run(p.add_run("IELTS ACADEMIC  ·  每日精读精听计划"), size=8.5, color=ACCENT, spacing=1.4)
 
     title_en = lesson["title"].split("·")[-1].strip()
     day = lesson["title"].split("·")[0].strip()
@@ -428,7 +428,7 @@ def build_docx(lesson, zh, out_path, cn_title=""):
                       "　听力音频与题目见 study.html。"), size=8, color=LIGHT)
 
     doc.core_properties.title = f"{day} {title_en} · 英汉对照"
-    doc.core_properties.author = "IELTS 30-day plan"
+    doc.core_properties.author = "IELTS daily reading plan"
     doc.save(out_path)
     return out_path
 
