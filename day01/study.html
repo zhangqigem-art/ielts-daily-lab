@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day01 · IELTS 精读听力</title>
+<style>
+:root{
+  --paper:#f7f3ec; --card:#fffdf9; --ink:#1f1c18; --mid:#5d554b; --faint:#8d8478;
+  --line:#e2d9cb; --accent:#9d4b2c; --accent-soft:#f2e4d9;
+  --serif:"Georgia","Iowan Old Style","Songti SC","Times New Roman",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 120px}
+header.top{padding:52px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-family:var(--serif);font-size:1.95rem;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--mid);font-size:.9rem;margin:0;line-height:2.05}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;letter-spacing:.06em}
+nav a{color:var(--faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{font-family:var(--serif);font-size:1.28rem;margin:56px 0 18px;padding-bottom:10px;
+  border-bottom:1px solid var(--line)}
+h3{font-size:.95rem;margin:28px 0 10px;color:var(--accent);letter-spacing:.04em}
+h4{font-size:.9rem;margin:26px 0 10px;color:var(--mid);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 16px;font-size:1rem}
+.article{font-family:var(--serif);font-size:1.085rem;line-height:1.95;margin-top:26px}
+.plabel{font-family:var(--sans);font-size:.72rem;font-weight:700;color:#fff;background:var(--accent);
+  width:22px;height:22px;line-height:22px;text-align:center;border-radius:3px;margin:34px 0 -4px}
+.para{margin-bottom:14px}
+.para:hover{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 65%)}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--card);border-left:3px solid var(--accent);
+  color:var(--mid);font-size:.92rem;border-radius:0 4px 4px 0}
+code{background:#efe8dc;padding:1px 5px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.89rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f1e9dd;font-weight:600;color:var(--mid);white-space:nowrap}
+ul,ol{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px;font-size:.97rem}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks li{margin-bottom:12px}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:.97rem}
+ul.tasks input{margin-top:6px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+ul.tasks input:checked+span{color:var(--faint);text-decoration:line-through}
+.player{position:sticky;top:0;z-index:9;background:rgba(247,243,236,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.player .wrap{padding-bottom:0;max-width:none}
+.tracks{display:flex;gap:12px;row-gap:10px;flex-wrap:wrap;align-items:center}
+.track{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 12px}
+.track span{font-size:.76rem;color:var(--mid);white-space:nowrap}
+.track b{font-size:.78rem;font-weight:600;white-space:nowrap}
+audio{height:30px;width:180px;flex:none}
+.answers{display:none}
+.answers.on{display:block}
+/* ---- 答案模式：原文下方补中文 + 抄写/默写框 ---- */
+.zh,.zhread,.copy{display:none}
+body.showzh .zh{display:block;margin:-2px 0 14px;padding:10px 14px;background:var(--card);
+  border-left:2px solid var(--accent-soft);color:var(--mid);font-family:var(--sans);
+  font-size:.93rem;line-height:1.85;border-radius:0 3px 3px 0}
+body.showzh .zhread{display:block;margin:-6px 0 18px;color:var(--faint);font-size:.82rem;
+  line-height:1.75}
+body.showzh .zhread b{color:var(--accent);font-weight:600;margin-right:8px;letter-spacing:.08em}
+body.showzh .copy{display:block;margin:0 0 26px}
+.copy summary{cursor:pointer;font-size:.82rem;color:var(--faint);letter-spacing:.04em;
+  list-style:none;padding:5px 0}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary::before{content:"▸ ";color:var(--accent)}
+.copy[open] summary::before{content:"▾ "}
+.copy summary:hover{color:var(--accent)}
+.copy textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;font-family:var(--serif);
+  font-size:1rem;line-height:2.05;color:var(--ink);border:1px solid var(--line);border-radius:4px;
+  resize:vertical;min-height:132px;
+  background:repeating-linear-gradient(var(--card) 0 40px,var(--line) 40px 41px)}
+.copy textarea:focus{outline:none;border-color:var(--accent)}
+.copy-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;
+  font-size:.74rem;color:var(--faint)}
+.copy-clr{border:1px solid var(--line);background:transparent;color:var(--faint);border-radius:999px;
+  padding:3px 12px;font-size:.74rem;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.copy-clr:hover{color:var(--accent);border-color:var(--accent)}
+.toggle{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:12px 20px;font-size:.85rem;letter-spacing:.04em;cursor:pointer;
+  box-shadow:0 6px 20px rgba(157,75,44,.28);font-family:var(--sans)}
+.toggle:hover{background:#863d22}
+/* ---- 第一遍做题倒计时 ---- */
+.timer{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 15px;
+  transition:border-color .25s,background .25s}
+.t-clock{font-family:var(--serif);font-size:1.06rem;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;min-width:60px;text-align:center}
+.timer.warn{border-color:#d9a273;background:#fdf5ec}
+.timer.warn .t-clock{color:#b3541e}
+.timer.done{border-color:#b23a2e;background:#fbeeec;animation:tick-pulse 1.05s ease-in-out 2}
+.timer.done .t-clock{color:#b23a2e}
+@keyframes tick-pulse{50%{transform:scale(1.035)}}
+.t-btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.78rem;letter-spacing:.03em;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.t-btn:hover{background:#863d22}
+.t-btn.ghost{background:transparent;color:var(--faint);border:1px solid var(--line);padding:5px 12px}
+.t-btn.ghost:hover{color:var(--accent);border-color:var(--accent);background:transparent}
+.t-hint{font-size:.72rem;color:var(--faint);white-space:nowrap;padding-right:2px}
+@media (max-width:700px){.track audio{width:132px}h1{font-size:1.5rem}.article{font-size:1rem}
+  .t-hint{display:none}.timer{margin-left:0;width:100%;justify-content:space-between}}
+@media print{.toggle,.player,nav,.copy{display:none}.answers{display:block}
+  body.showzh .zh,body.showzh .zhread{display:block}}
+</style></head>
+<body data-day="day01">
+<div class="player"><div class="wrap"><div class="tracks"><div class="track"><b>正常语速</b><audio controls preload="none" src="audio/day01_listen.mp3"></audio><span>盲听 + 精听</span></div><div class="track"><b>慢速</b><audio controls preload="none" src="audio/day01_slow.mp3"></audio><span>跟读 / 听写</span></div><div class="track"><b>词块</b><audio controls preload="none" src="audio/day01_vocab.mp3"></audio><span>跟读记忆</span></div><div class="timer" id="tWrap" data-limit="1200" title="快捷键 T：开始 / 暂停"><span class="t-clock" id="tClock">20:00</span><button class="t-btn" id="tGo">开始</button><button class="t-btn ghost" id="tReset">重置</button><span class="t-hint" id="tHint">第一遍限时做题</span></div></div></div></div>
+<div class="wrap">
+<header class="top">
+<h1>Day 01 · The Night Train Returns</h1><p class="lede"><strong>雅思学术类 · 30 日精读听力计划 · 第 1 天</strong><br>题材：交通 / 环境 / 公共政策　｜　题型：段落标题匹配 + 判断题 + 摘要填空 + 单选<br>建议用时 100 分钟（做题 20 分钟 + 精读与跟读 80 分钟）</p>
+<nav><a href="#article">文章</a><a href="#questions">做题</a><a href="#answers">解析</a>
+<a href="#vocab">词块</a><a href="#patterns">句型</a><a href="#output">今日输出</a></nav>
+</header>
+<main>
+<article class="article" id="article"><h3 class="plabel">A</h3><p class="para">At half past nine on a raw January evening, the concourse of Vienna&#x27;s main station is busier than the hour deserves. Travellers in walking boots queue along platform 6, not for a late commuter service but for the Nightjet to Paris. By breakfast they will be in the French capital, having slept through the Alps, the German border and most of eastern France. The alternative — a two-hour flight — would have meant a bus to the airport before dawn, two hours of waiting, and another hour of travel at the far end.</p><div class="zh">元月的一个阴冷傍晚，九点半，维也纳中央车站的大厅比这个钟点本该有的样子热闹得多。穿着徒步靴的旅客沿着 6 号站台排起长队，等的不是深夜的通勤列车，而是开往巴黎的 Nightjet 夜车。到早餐时分，他们已身在法国首都——一觉睡过了阿尔卑斯山、德国边境和法国东部的大半。另一种选择——两小时的航班——意味着天不亮就得坐大巴去机场，在机场等上两小时，落地后再花一小时赶路。</div><p class="zhread"><b>导读</b>一个具体的冬夜、一个具体的站台——用场景而不是数据开场，把「夜车 vs 飞机」的对照立起来。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="A" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">B</h3><p class="para">It was not always like this, and it was not always otherwise. In the 1980s, sleeping cars linked most European capitals; a traveller could board in Lisbon and step out in Copenhagen. The 1990s changed the arithmetic. Liberalised aviation allowed budget carriers to undercut rail on almost every long route, while state railways, under pressure to cover their costs, looked at sleeper services and saw only losses. Carriages were mothballed, routes were scrapped, and by 2016 Germany&#x27;s national operator had withdrawn from the business altogether. Track access charges — the fees an operator pays for every kilometre of railway it uses — made matters worse. A sleeper train is heavy, slow, and occupies a long stretch of line for hours on end.</p><div class="zh">事情并非一向如此，也并非一向如彼。1980 年代，卧铺车厢连接着欧洲大多数首都；旅客可以在里斯本上车，在哥本哈根下车。1990 年代改变了这笔账的算法。航空自由化让廉价航空公司几乎在每条长途线路上都能压过铁路；而各国国营铁路在自负盈亏的压力下，看卧铺业务只看见亏损。车厢被封存，线路被取消，到 2016 年，德国国家铁路运营商已彻底退出这项业务。线路使用费——运营商为所行驶的每一公里铁路支付的费用——让情况更糟。一列卧铺车又重又慢，还会一连数小时占据长长一段线路。</div><p class="zhread"><b>导读</b>兴衰史。鼎盛（1980s 全欧连通）→ 转折（廉航自由化 + 线路使用费）→ 终局（2016 年德国国铁彻底退出）。注意最后一句在解释「为什么卧铺车天然吃亏」。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="B" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">C</h3><p class="para">The turnaround began, improbably, with a second-hand purchase. In 2016 Austria&#x27;s state operator, ÖBB, bought a fleet of sleeping cars that Germany no longer wanted and relaunched them as the Nightjet. The timing was fortunate. Climate concern had begun to change how younger Europeans thought about flying, and a Swedish word for the resulting embarrassment — flygskam, or flight shame — entered several languages. France, which had scrapped most of its overnight services, brought two routes back in 2021. New links followed: Vienna to Paris, Berlin to Brussels, Stockholm to Hamburg. For a certain kind of traveller, the night train had become the respectable way to cross a continent.</p><div class="zh">转机来得难以想象，起点竟是一次二手采购。2016 年，奥地利国家铁路 ÖBB 买下了德国不再想要的一批卧铺车厢，以 Nightjet 之名重新投入运营。时机算是幸运。气候忧虑已开始改变年轻一代欧洲人对飞行的看法，一个形容随之而来的羞愧感的瑞典词——flygskam，即「飞行羞耻」——进入了多种语言。法国曾砍掉大部分夜班服务，2021 年恢复了其中两条线路。新的连接接踵而至：维也纳到巴黎、柏林到布鲁塞尔、斯德哥尔摩到汉堡。对某一类旅客而言，夜车已成为横穿一个大陆的体面方式。</div><p class="zhread"><b>导读</b>转折点。两个条件同时到位：供给端的二手车底，需求端的气候情绪（flygskam）。这是「复兴」类话题的经典论证结构。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="C" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">D</h3><p class="para">Yet romance is easier than profit. A sleeping car carries perhaps thirty passengers; a seated coach carries more than twice as many, with none of the bedding, the laundry or the cabin crew. Shunting carriages at three in the morning costs money, and so does the space a sixteen-carriage train occupies on a congested line. Load factors on the most popular routes are high, but margins remain thin, and several services survive only on public subsidies. Cross-border working adds another layer of difficulty: a single journey may cross four countries, each with its own signalling, its own safety rules and its own claims on scarce track paths — a patchwork that no single operator controls. A delay in one country ripples through the night into the next, and the company that owns the train is rarely the one that caused it.</p><div class="zh">然而浪漫比盈利容易。一节卧铺车厢大约只载三十名乘客；一节坐席车厢的载客量是它的两倍多，且不需要床品、洗涤和乘务班组。凌晨三点调车要花钱；一列十六节车厢的火车在拥堵线路上占用的空间也要花钱。最热门线路的载客率很高，但利润率依旧微薄，若干班次仅靠公共补贴才得以维持。跨境运营又添一层困难：一趟行程可能穿越四个国家，各有各的信号系统、各的安全规则、各自对稀缺线路时段的主张——这幅拼图没有任何单一运营商能掌控。一个国家的晚点会连夜一路波及下一个国家，而拥有这列车的公司，往往并不是造成晚点的那一方。</div><p class="zhread"><b>导读</b>算账段。「浪漫比盈利容易」是本段的论点句，后面全是证据：载客量、床品、调车、线路时段、跨境协调、晚点归责。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="D" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">E</h3><p class="para">Brussels has noticed. The European Commission has promised a plan to make cross-border night services easier to run, and ÖBB has ordered a new generation of rolling stock able to work on several national networks at once. Sceptics dismiss the whole thing as a niche enthusiasm, pointing out that even on the most generous forecasts sleepers will carry a small fraction of Europe&#x27;s passengers — perhaps two per cent of passenger-kilometres. The question, though, may not be how many people take the night train, but what its existence says about the alternatives that were allowed to disappear. Whether a railway that once served a continent can be rebuilt from a handful of routes is something no timetable can answer.</p><div class="zh">布鲁塞尔已经注意到了。欧盟委员会承诺拿出一份计划，让跨境夜班服务更容易运营；ÖBB 也已订购新一代车辆，能够同时在多个国家的路网上运行。怀疑者把这一切斥为小众狂热，指出即便按最乐观的预测，卧铺车承担的也只是欧洲旅客的一小部分——客运周转量或许只有百分之二。但问题或许不在于有多少人坐夜车，而在于它的存在，说明了那些被允许消失的替代方案什么。一条曾服务整个大陆的铁路，能否从寥寥几条线路重建起来——这是任何一张时刻表都回答不了的。</div><p class="zhread"><b>导读</b>前景段，也是全文的落点：作者不争论「有多少人坐」，而问「它的存在说明了什么」。这是结尾从数量抬升到价值层面的写法，写作可迁移。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="E" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h2 id="questions">题目 Questions</h2><blockquote>限时 20 分钟，一次做完，不要查词。做完再看答案。</blockquote><h4>Questions 1–4　段落标题匹配</h4><p>Reading Passage 1 has five paragraphs, <strong>A–E</strong>. Choose the correct heading for paragraphs <strong>B–E</strong> from the list of headings below. Write the correct number <strong>i–vii</strong> in the boxes.</p><p><strong>List of Headings</strong></p><div class="tw"><table><tr><th></th><th></th></tr><tr><td><strong>i</strong></td><td>The awkward arithmetic of sleeper trains</td></tr><tr><td><strong>ii</strong></td><td>A revival built on second-hand stock and a change of mood</td></tr><tr><td><strong>iii</strong></td><td>A powerful symbol with a modest share of the market</td></tr><tr><td><strong>iv</strong></td><td>How cheap flights and track fees ended a golden age</td></tr><tr><td><strong>v</strong></td><td>How airlines fought back against the railways</td></tr><tr><td><strong>vi</strong></td><td>Why travellers are turning away from airports</td></tr><tr><td><strong>vii</strong></td><td>The case for building new high-speed lines</td></tr></table></div><ol><li>Paragraph B　____</li><li>Paragraph C　____</li><li>Paragraph D　____</li><li>Paragraph E　____</li></ol><h4>Questions 5–8　判断题</h4><p>Do the following statements agree with the information given in the passage?</p><p>Write <strong>TRUE</strong> if the statement agrees with the information, <strong>FALSE</strong> if the statement contradicts the information, <strong>NOT GIVEN</strong> if there is no information on this.</p><ol><li>Germany&#x27;s national operator had stopped running sleeper services before ÖBB bought its carriages.　____</li><li>France brought back overnight services later than Austria launched the Nightjet.　____</li><li>A seated coach earns more money on a journey than a sleeping car.　____</li><li>Every new cross-border night service now covers its costs.　____</li></ol><h4>Questions 9–11　摘要填空</h4><p>Complete the summary below. Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><p>Running a sleeper is expensive. A sleeping car holds only about thirty <strong>9</strong> ______, yet the train still needs cabin crew, bedding and laundry. Operators must also pay <strong>10</strong> ______ for the track they use, and compete for scarce <strong>11</strong> ______ on busy lines.</p><h4>Questions 12–13　单项选择</h4><ol><li>What does the writer suggest about ÖBB&#x27;s purchase in 2016?</li></ol><p><strong>A</strong> It was an unlikely move that happened to suit the mood of the moment. <strong>B</strong> It was ordered by the Austrian government. <strong>C</strong> It was intended to compete with airlines on speed. <strong>D</strong> It was a temporary fix while new trains were built.</p><ol><li>Which best describes the writer&#x27;s attitude in the final paragraph?</li></ol><p><strong>A</strong> Uncritical enthusiasm. <strong>B</strong> Realism tempered by sympathy for the project. <strong>C</strong> Complete indifference. <strong>D</strong> Confidence that sleepers will soon dominate the market.</p></article>
+</main>
+<div class="answers" id="answers"><h2>答案与解析 Answers</h2><p><strong>1. iv　2. ii　3. i　4. iii　5. TRUE　6. TRUE　7. NOT GIVEN　8. FALSE　9. passengers　10. (access) charges　11. paths　12. A　13. B</strong></p><h4>1–4 段落标题匹配</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>为什么对</th></tr><tr><td>1</td><td><strong>iv</strong></td><td>B 段：<em>budget carriers <strong>undercut</strong> rail</em>；<em>routes were <strong>scrapped</strong></em>；<em>by 2016 … had <strong>withdrawn</strong></em>；<em>track access charges</em></td><td>全段两条主线：廉价航空抢客 + 铁路费用上升，共同终结了旧时代。</td></tr><tr><td>2</td><td><strong>ii</strong></td><td>C 段：<em>bought a fleet of sleeping cars that Germany <strong>no longer wanted</strong></em>；<em>climate concern</em>；<em>flight shame</em></td><td>&quot;second-hand stock&quot; = 二手车底，&quot;change of mood&quot; = 气候意识与 flygskam。</td></tr><tr><td>3</td><td><strong>i</strong></td><td>D 段：<em>A sleeping car carries perhaps thirty passengers; a seated coach carries more than twice as many</em>；<em>margins remain thin</em></td><td>整段在算账：载客少、成本高、利润率薄。&quot;arithmetic&quot; 正是&quot;算账&quot;。</td></tr><tr><td>4</td><td><strong>iii</strong></td><td>E 段：<em>a <strong>niche</strong> enthusiasm</em>；<em>a <strong>small fraction</strong> … two per cent</em>；<em>what its <strong>existence says</strong> about the alternatives</em></td><td>最后一段一边给数字（份额小），一边抬高它的象征意义（symbol）。</td></tr></table></div><p><strong>干扰项为什么错</strong>：v——航空公司并没有&quot;反击铁路&quot;，文中只是市场自由化让廉航有了价格优势；vi——A 段虽提到机场麻烦，但不在 B–E 的设问范围内，且没有任何一段以&quot;旅客逃离机场&quot;为主题；vii——全文没有讨论新建高铁。</p><h4>5–8 判断题</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>5</td><td><strong>TRUE</strong></td><td>B 段 <em>by 2016 Germany&#x27;s national operator had withdrawn from the business altogether</em>；C 段 <em>bought … cars that Germany no longer wanted</em></td><td>两处信息一致：德国先退出，奥地利再接盘。&quot;had withdrawn&quot; 的过去完成时也提示&quot;先于&quot;购买发生。</td></tr><tr><td>6</td><td><strong>TRUE</strong></td><td>C 段 <em>In 2016 Austria&#x27;s … relaunched them as the Nightjet</em>；<em>France … brought two routes back in <strong>2021</strong></em></td><td>2016 早于 2021。</td></tr><tr><td>7</td><td><strong>NOT GIVEN</strong></td><td>D 段只说载客量（30 人 vs 两倍多）与成本</td><td>载客量≠收入。文中从未比较两种车厢的<strong>收入</strong>，属于典型的&quot;看似能推算，实则未提及&quot;。</td></tr><tr><td>8</td><td><strong>FALSE</strong></td><td>D 段 <em>several services <strong>survive only on public subsidies</strong></em></td><td>&quot;only on subsidies&quot; 直接否定 &quot;covers its costs&quot;；且 <em>several</em>（若干）与 <em>every</em>（全部）在范围上也不符。</td></tr></table></div><blockquote><strong>判断题铁律</strong>：只有当原文与题干<strong>互相矛盾</strong>时才选 FALSE；原文&quot;没提、或提了别的维度&quot;一律 NOT GIVEN。第 7 题最容易误选 FALSE——文中提到坐席车厢载客多，但&quot;载客多&quot;不等于&quot;赚钱多&quot;。</blockquote><h4>9–11 摘要填空</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th></tr><tr><td>9</td><td><strong>passengers</strong></td><td><em>A sleeping car carries perhaps thirty <strong>passengers</strong></em></td></tr><tr><td>10</td><td><strong>(access) charges</strong></td><td><em>Track <strong>access charges</strong> — the fees an operator pays for every kilometre of railway it uses</em></td></tr><tr><td>11</td><td><strong>paths</strong>（或 track paths）</td><td><em>its own claims on scarce <strong>track paths</strong></em></td></tr></table></div><blockquote>填空题三件事：① 预判词性（9 名词复数、10 名词、11 名词复数）；② 抓空前后的同义改写（<em>holds only about thirty</em> ↔ <em>carries perhaps thirty</em>）；③ 抄原文原词，<strong>不要改词形、不要加冠词</strong>。</blockquote><h4>12–13 单项选择</h4><p><strong>12. A</strong>　定位：<em>The turnaround began, <strong>improbably</strong>, with a second-hand purchase … The timing was <strong>fortunate</strong>.</em> &quot;improbably&quot; = unlikely（不太可能成功），&quot;timing was fortunate&quot; = 恰好赶上时代情绪。B 文中无据；C 与全文相反（夜车比飞机慢得多）；D 无据。</p><p><strong>13. B</strong>　末段一边承认 <em>Sceptics dismiss … niche enthusiasm</em>、份额只有 2%，一边用 <em>what its existence says about the alternatives</em> 表达惋惜与珍视——典型的&quot;清醒但不冷漠&quot;。A 错在 uncritical，C 错在 indifference（作者显然在意），D 与 <em>small fraction</em> 矛盾。</p><h2>核心词块 Vocabulary</h2><ul class=""><li><strong>concourse</strong> /ˈkɒŋkɔːs/ n. 车站大厅 — <em>We waited under the station clock in the crowded concourse.</em></li><li><strong>undercut</strong> /ˌʌndəˈkʌt/ v. 以更低价格抢走（生意） — <em>Online retailers routinely undercut high-street shops.</em></li><li><strong>mothball</strong> /ˈmɒθbɔːl/ v. 封存、搁置（设备或计划） — <em>The factory was mothballed rather than sold.</em></li><li><strong>scrap</strong> /skræp/ v. 取消、废弃（计划、服务） — <em>The council scrapped the plan after two years of protest.</em></li><li><strong>track access charges</strong> n. 线路使用费 — <em>Freight companies complain that track access charges make short journeys uneconomic.</em></li><li><strong>rolling stock</strong> n. 铁路车辆（总称） — <em>The operator has ordered new rolling stock for the northern line.</em></li><li><strong>load factor</strong> /ˈləʊd fæktə/ n. 载客率、上座率 — <em>Airlines protect profits by raising fares when load factors are high.</em></li><li><strong>shunt</strong> /ʃʌnt/ v. 调车、把车厢转轨 — <em>Carriages have to be shunted into the sidings overnight.</em></li><li><strong>subsidy</strong> /ˈsʌbsədi/ n. 补贴 — <em>Rural bus routes survive only on government subsidy.</em></li><li><strong>patchwork</strong> /ˈpætʃwɜːk/ n. 拼凑而成的东西 — <em>Drivers face a patchwork of local rules and charges.</em></li><li><strong>ripple</strong> /ˈrɪpl/ v. （影响）连锁扩散 — <em>A strike at one port ripples through supply chains across the region.</em></li><li><strong>niche</strong> /niːʃ/ n. 小众市场；adj. 小众的 — <em>The brand has quietly built a niche in repair rather than replacement.</em></li></ul><p><strong>文化补充</strong>：<em>flygskam</em>（飞行羞耻）是瑞典语，2018 年前后进入英语媒体，与 <em>tågskryt</em>（以坐火车为荣）成对出现——写作里用一次，足以显示你对环境话题的语料积累。</p><h2>句型库 Sentence Patterns</h2><p>写作可迁移的 5 个结构（配中译，方便回译练习）：</p><ol><li><strong>It was not always like this, and it was not always otherwise.</strong></li></ol><p>情况并非一直如此，也并非从来如此。→ 用于&quot;今昔对比&quot;段的首句，一句话立起时间轴。</p><ol><li><strong>The 1990s changed the arithmetic.</strong></li></ol><p>九十年代改变了这笔账的算法。→ <code>X changed the arithmetic</code> 是极高效的&quot;转折句&quot;，可替换 <em>changed the situation / changed the balance of costs</em>。</p><ol><li><strong>Yet romance is easier than profit.</strong></li></ol><p>然而，浪漫比盈利容易。→ <code>Yet A is easier than B</code> 用于让步转折，比自己写 <em>However, it is difficult to make money</em> 高级得多。</p><ol><li><strong>Sceptics dismiss the whole thing as a niche enthusiasm.</strong></li></ol><p>怀疑者把这一切斥为小众狂热。→ <code>dismiss X as Y</code>（把 X 斥为 Y），议论文里用来引出反方。</p><ol><li><strong>The question may not be how many …, but what its existence says about …</strong></li></ol><p>问题或许不在于有多少……，而在于它的存在说明了……的什么。→ 结论段万能句式，把讨论从数量抬到价值层面。</p><h2>今日输出任务 Output</h2><ul class="tasks"><li class="task"><label><input type="checkbox"> <span><strong>听</strong>：盲听第 1 遍抓 3 个场景细节；第 2 遍写下 8 个你听清的名词短语（不看文本）。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>读</strong>：逐句精读 A–E，把每段的&quot;段落主旨&quot;用 6 个英文词写在本子边上。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>跟读</strong>：用慢速音频逐句 shadowing 3 遍（每句落后原音 1–2 个词），再跟正常速一遍。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>说</strong>：用 2 分钟回答 <em>Describe a long journey you would like to make.</em>（Part 2），必须用上 <em>undercut / subsidy / ripple</em> 中的两个，录音回听。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>写</strong>：100 词主体段——<em>Some people argue that governments should subsidise public transport rather than build new roads.</em> 至少用上句型 3 和句型 5。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>背</strong>：只背 5 个句型 + 6 个词块，<strong>不要背整篇文章</strong>（整篇背诵迁移率极低，且考场套用会被判 memorised）。</span></label></li></ul><blockquote><strong>明天早上 10 分钟复习</strong>：重听慢速音频的 B、D 两段，口头复述&quot;为什么夜车当年会消失 / 为什么难赚钱&quot;。</blockquote><p><em>说明：本文为雅思风格教学改写文本，文中具体数字与年份仅为阅读训练设置，写作引用时请自行核实来源。</em></p></div>
+</div>
+<button class="toggle" title="展开答案、原文译文与默写框（快捷键 A）">显示答案 ✓</button>
+<script>
+const KEY='ielts30d:'+document.body.dataset.day;
+document.querySelectorAll('ul.tasks input').forEach((el,i)=>{
+  el.checked = localStorage.getItem(KEY+':'+i)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(KEY+':'+i, el.checked?'1':'0'));
+});
+const box=document.querySelector('.answers'), btn=document.querySelector('.toggle');
+function setAns(on){
+  box.classList.toggle('on',on);
+  document.body.classList.toggle('showzh',on);
+  btn.textContent=on?'隐藏答案':'显示答案 ✓';
+  btn.title=on?'收起答案、原文译文与默写框':'展开答案、原文译文与默写框（快捷键 A）';
+}
+btn.addEventListener('click',()=>setAns(!box.classList.contains('on')));
+const typing=el=>el.tagName==='INPUT'||el.tagName==='TEXTAREA';
+document.addEventListener('keydown',e=>{
+  if((e.key==='a'||e.key==='A')&&!typing(e.target)){setAns(!box.classList.contains('on'));}
+});
+
+/* ---- 每段抄写 / 默写框：自动保存 ---- */
+document.querySelectorAll('textarea[data-copy]').forEach(t=>{
+  const k='ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy;
+  try{t.value=localStorage.getItem(k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value);}catch(e){}});
+});
+document.querySelectorAll('.copy-clr').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const t=b.closest('.copy').querySelector('textarea');
+    t.value='';
+    try{localStorage.removeItem('ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy);}catch(e){}
+    t.focus();
+  });
+});
+
+/* ---- 第一遍做题倒计时（快捷键 T） ---- */
+(()=>{
+  const box=document.getElementById('tWrap'); if(!box) return;
+  const limit=(parseInt(box.dataset.limit,10)||1200)*1000;
+  const clock=document.getElementById('tClock'), go=document.getElementById('tGo'),
+        reset=document.getElementById('tReset'), hint=document.getElementById('tHint');
+  const KEY2='ielts30d:timer:'+document.body.dataset.day;
+  let endAt=0, left=limit, running=false, tid=null, beeped=false;
+
+  const fmt=ms=>{const s=Math.max(0,Math.round(ms/1000));
+    return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+
+  function paint(){
+    const ms = running ? endAt-Date.now() : left;
+    clock.textContent=fmt(ms);
+    box.classList.toggle('warn', ms<=300000 && ms>0);
+    box.classList.toggle('done', ms<=0);
+    if(ms<=0 && !beeped){beeped=true; if(running){clearInterval(tid);tid=null;running=false;left=0;
+      go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案';} beep();}
+  }
+  function beep(){
+    try{
+      const C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+      const ctx=new C();
+      [0,0.3,0.6].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value = i===2?1046:880;
+        o.connect(g); g.connect(ctx.destination);
+        const at=ctx.currentTime+t;
+        g.gain.setValueAtTime(0.0001,at);
+        g.gain.exponentialRampToValueAtTime(0.2,at+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001,at+0.26);
+        o.start(at); o.stop(at+0.28);
+      });
+      setTimeout(()=>{try{ctx.close();}catch(e){}},1600);
+    }catch(e){}
+  }
+  function save(){
+    try{localStorage.setItem(KEY2,JSON.stringify({left: running?endAt-Date.now():left, run:running, at:Date.now()}));}catch(e){}
+  }
+  function start(){
+    if(running || left<=0) return;
+    running=true; beeped=false; endAt=Date.now()+left;
+    go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+    clearInterval(tid); tid=setInterval(paint,250); paint(); save();
+  }
+  function pause(){
+    if(!running) return;
+    running=false; left=Math.max(0,endAt-Date.now());
+    clearInterval(tid); tid=null;
+    go.textContent = left>0 ? '继续' : '已结束';
+    hint.textContent = left>0 ? '已暂停 · 按 T 或点继续' : '时间到 · 停笔，对答案';
+    paint(); save();
+  }
+  function restore(){
+    try{
+      const raw=localStorage.getItem(KEY2); if(!raw) return;
+      const s=JSON.parse(raw);
+      if(s.run){
+        const ms=s.left-(Date.now()-s.at);
+        left=Math.max(0,ms);
+        if(left>0){ running=true; beeped=false; endAt=Date.now()+left;
+          go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+          tid=setInterval(paint,250); }
+        else { beeped=true; go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案'; }
+      }else if(typeof s.left==='number'){
+        left=s.left;
+        go.textContent = left<=0 ? '已结束' : (left<limit ? '继续' : '开始');
+        if(left<=0){ beeped=true; hint.textContent='时间到 · 停笔，对答案'; }
+      }
+      paint();
+    }catch(e){}
+  }
+  go.addEventListener('click',()=> running?pause():start());
+  reset.addEventListener('click',()=>{
+    clearInterval(tid); tid=null; running=false; beeped=false; left=limit;
+    go.textContent='开始'; hint.textContent='第一遍限时做题';
+    try{localStorage.removeItem(KEY2);}catch(e){}
+    paint();
+  });
+  document.addEventListener('keydown',e=>{
+    if((e.key==='t'||e.key==='T') && !typing(e.target) && !e.metaKey && !e.ctrlKey){
+      running?pause():start();
+    }
+  });
+  paint(); restore();
+})();
+</script>
+</body></html>
