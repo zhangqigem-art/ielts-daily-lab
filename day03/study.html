@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day03 · IELTS 精读听力</title>
+<style>
+:root{
+  --paper:#f7f3ec; --card:#fffdf9; --ink:#1f1c18; --mid:#5d554b; --faint:#8d8478;
+  --line:#e2d9cb; --accent:#9d4b2c; --accent-soft:#f2e4d9;
+  --serif:"Georgia","Iowan Old Style","Songti SC","Times New Roman",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 120px}
+header.top{padding:52px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-family:var(--serif);font-size:1.95rem;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--mid);font-size:.9rem;margin:0;line-height:2.05}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;letter-spacing:.06em}
+nav a{color:var(--faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{font-family:var(--serif);font-size:1.28rem;margin:56px 0 18px;padding-bottom:10px;
+  border-bottom:1px solid var(--line)}
+h3{font-size:.95rem;margin:28px 0 10px;color:var(--accent);letter-spacing:.04em}
+h4{font-size:.9rem;margin:26px 0 10px;color:var(--mid);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 16px;font-size:1rem}
+.article{font-family:var(--serif);font-size:1.085rem;line-height:1.95;margin-top:26px}
+.plabel{font-family:var(--sans);font-size:.72rem;font-weight:700;color:#fff;background:var(--accent);
+  width:22px;height:22px;line-height:22px;text-align:center;border-radius:3px;margin:34px 0 -4px}
+.para{margin-bottom:14px}
+.para:hover{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 65%)}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--card);border-left:3px solid var(--accent);
+  color:var(--mid);font-size:.92rem;border-radius:0 4px 4px 0}
+code{background:#efe8dc;padding:1px 5px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.89rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f1e9dd;font-weight:600;color:var(--mid);white-space:nowrap}
+ul,ol{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px;font-size:.97rem}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks li{margin-bottom:12px}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:.97rem}
+ul.tasks input{margin-top:6px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+ul.tasks input:checked+span{color:var(--faint);text-decoration:line-through}
+.player{position:sticky;top:0;z-index:9;background:rgba(247,243,236,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.player .wrap{padding-bottom:0;max-width:none}
+.tracks{display:flex;gap:12px;row-gap:10px;flex-wrap:wrap;align-items:center}
+.track{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 12px}
+.track span{font-size:.76rem;color:var(--mid);white-space:nowrap}
+.track b{font-size:.78rem;font-weight:600;white-space:nowrap}
+audio{height:30px;width:180px;flex:none}
+.answers{display:none}
+.answers.on{display:block}
+/* ---- 答案模式：原文下方补中文 + 抄写/默写框 ---- */
+.zh,.zhread,.copy{display:none}
+body.showzh .zh{display:block;margin:-2px 0 14px;padding:10px 14px;background:var(--card);
+  border-left:2px solid var(--accent-soft);color:var(--mid);font-family:var(--sans);
+  font-size:.93rem;line-height:1.85;border-radius:0 3px 3px 0}
+body.showzh .zhread{display:block;margin:-6px 0 18px;color:var(--faint);font-size:.82rem;
+  line-height:1.75}
+body.showzh .zhread b{color:var(--accent);font-weight:600;margin-right:8px;letter-spacing:.08em}
+body.showzh .copy{display:block;margin:0 0 26px}
+.copy summary{cursor:pointer;font-size:.82rem;color:var(--faint);letter-spacing:.04em;
+  list-style:none;padding:5px 0}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary::before{content:"▸ ";color:var(--accent)}
+.copy[open] summary::before{content:"▾ "}
+.copy summary:hover{color:var(--accent)}
+.copy textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;font-family:var(--serif);
+  font-size:1rem;line-height:2.05;color:var(--ink);border:1px solid var(--line);border-radius:4px;
+  resize:vertical;min-height:132px;
+  background:repeating-linear-gradient(var(--card) 0 40px,var(--line) 40px 41px)}
+.copy textarea:focus{outline:none;border-color:var(--accent)}
+.copy-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;
+  font-size:.74rem;color:var(--faint)}
+.copy-clr{border:1px solid var(--line);background:transparent;color:var(--faint);border-radius:999px;
+  padding:3px 12px;font-size:.74rem;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.copy-clr:hover{color:var(--accent);border-color:var(--accent)}
+.toggle{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:12px 20px;font-size:.85rem;letter-spacing:.04em;cursor:pointer;
+  box-shadow:0 6px 20px rgba(157,75,44,.28);font-family:var(--sans)}
+.toggle:hover{background:#863d22}
+/* ---- 第一遍做题倒计时 ---- */
+.timer{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 15px;
+  transition:border-color .25s,background .25s}
+.t-clock{font-family:var(--serif);font-size:1.06rem;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;min-width:60px;text-align:center}
+.timer.warn{border-color:#d9a273;background:#fdf5ec}
+.timer.warn .t-clock{color:#b3541e}
+.timer.done{border-color:#b23a2e;background:#fbeeec;animation:tick-pulse 1.05s ease-in-out 2}
+.timer.done .t-clock{color:#b23a2e}
+@keyframes tick-pulse{50%{transform:scale(1.035)}}
+.t-btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.78rem;letter-spacing:.03em;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.t-btn:hover{background:#863d22}
+.t-btn.ghost{background:transparent;color:var(--faint);border:1px solid var(--line);padding:5px 12px}
+.t-btn.ghost:hover{color:var(--accent);border-color:var(--accent);background:transparent}
+.t-hint{font-size:.72rem;color:var(--faint);white-space:nowrap;padding-right:2px}
+@media (max-width:700px){.track audio{width:132px}h1{font-size:1.5rem}.article{font-size:1rem}
+  .t-hint{display:none}.timer{margin-left:0;width:100%;justify-content:space-between}}
+@media print{.toggle,.player,nav,.copy{display:none}.answers{display:block}
+  body.showzh .zh,body.showzh .zhread{display:block}}
+</style></head>
+<body data-day="day03">
+<div class="player"><div class="wrap"><div class="tracks"><div class="track"><b>正常语速</b><audio controls preload="none" src="audio/day03_listen.mp3"></audio><span>盲听 + 精听</span></div><div class="track"><b>慢速</b><audio controls preload="none" src="audio/day03_slow.mp3"></audio><span>跟读 / 听写</span></div><div class="track"><b>词块</b><audio controls preload="none" src="audio/day03_vocab.mp3"></audio><span>跟读记忆</span></div><div class="timer" id="tWrap" data-limit="1200" title="快捷键 T：开始 / 暂停"><span class="t-clock" id="tClock">20:00</span><button class="t-btn" id="tGo">开始</button><button class="t-btn ghost" id="tReset">重置</button><span class="t-hint" id="tHint">第一遍限时做题</span></div></div></div></div>
+<div class="wrap">
+<header class="top">
+<h1>Day 03 · What Sleep Does to Memory</h1><p class="lede"><strong>雅思学术类 · 30 日精读听力计划 · 第 3 天</strong><br>题材：心理 / 神经科学 / 教育　｜　题型：判断题 + 表格填空 + 摘要填空<br>建议用时 100 分钟（做题 20 分钟 + 精读与跟读 80 分钟）</p>
+<nav><a href="#article">文章</a><a href="#questions">做题</a><a href="#answers">解析</a>
+<a href="#vocab">词块</a><a href="#patterns">句型</a><a href="#output">今日输出</a></nav>
+</header>
+<main>
+<article class="article" id="article"><h3 class="plabel">A</h3><p class="para">Sleep is the one behaviour we cannot opt out of, and for most of the twentieth century it was treated as an absence — a switch-off between useful bouts of waking. The first experiment to suggest otherwise was almost embarrassingly simple. In 1924 two graduate students, E. B. Jenkins and K. M. Dallenbach, read lists of nonsense syllables to volunteers and tested them after one, two, four and eight hours. Some volunteers stayed awake; others were allowed to sleep. The sleepers forgot far less. After eight hours, those who had slept recalled roughly twice as many syllables as those who had not. The result has been repeated hundreds of times since, and it has changed the way researchers talk about sleep: not a pause in learning, but part of it.</p><div class="zh">睡眠是我们唯一无法退出的行为；在二十世纪的大部分时间里，它被当作一种&quot;缺席&quot;——在有用的清醒时段之间的一次关机。第一个暗示并非如此的实验，简单得几乎令人难为情。1924 年，两名研究生 E. B. Jenkins 与 K. M. Dallenbach 向志愿者朗读无意义音节，然后在一、二、四、八小时后测试他们。一些志愿者保持清醒，另一些被允许睡觉。睡着的人忘得少得多。八小时之后，睡过的人记住的音节大约是没睡的人的两倍。此后这个结果被重复了数百次，也改变了研究者谈论睡眠的方式：它不是学习的暂停，而是学习的一部分。</div><p class="zhread"><b>导读</b>用 1924 年那个&quot;简单得令人难为情&quot;的实验开场，一句话给出可考的数字对照（两倍），再用一句 not…but 把全文的立场立起来：睡眠不是学习的暂停，而是学习的一部分。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="A" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">B</h3><p class="para">The mechanism, as far as it is understood, has two parts. During slow-wave sleep, which dominates the first half of the night, the hippocampus — a structure deep in the brain that registers new experiences quickly — replays the patterns of the previous day at speed. Recordings from rats in the 1990s showed the same sequences of neurons firing during sleep as during the maze runs that preceded it. These bursts are coordinated with slow oscillations in the cortex and with brief bursts of activity called spindles, and the combination appears to move memories into longer-term storage. REM sleep, which occupies more of the second half of the night, has been linked instead to procedural skills — the kind of knowledge that lives in fingers and balance rather than in words. The division of labour is not absolute, but it is consistent enough that researchers now speak of facts and skills having different night-time schedules.</p><div class="zh">就目前的理解，机制有两部分。慢波睡眠主导一夜的前半段；在这段时间里，大脑深处负责快速登记新经验的海马体，会高速重放前一天的模式。1990 年代的大鼠记录显示，睡眠时放电的神经元序列，与之前跑迷宫时相同。这些爆发与大脑皮层的慢振荡、以及与被称为纺锤波的短暂活动爆发相协调，而这一组合似乎把记忆移入更长期的存储。REM 睡眠占据一夜后半段的更多时间，它被联系到的却是程序性技能——那种存在于手指与平衡里、而不在文字里的知识。这种分工并非绝对，但足够一致，以至于研究者如今会说，事实与技能在夜里有不同的时间表。</div><p class="zhread"><b>导读</b>机理段，按&quot;两段夜晚&quot;分工：前半夜慢波＋海马体重放＋纺锤波＝事实类记忆入长期库；后半夜 REM＝程序性技能。表格填空题的四空几乎全在这一段，读时要能把 bursts、cycles 这类词与具体结构对上。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="B" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">C</h3><p class="para">Two lines of experiment have pushed the idea further. The first is cueing. If a distinctive smell is present while volunteers learn a task, presenting the same smell during slow-wave sleep improves recall the next morning — an effect reported by Jan Born&#x27;s group in 2007 and known as targeted memory reactivation. The second is the nap. Sara Mednick and colleagues found that a nap of about ninety minutes, long enough to include slow-wave sleep, improved performance on a visual task that normally declines across a day of testing. Sleep also seems to help with insight: in a 2004 study by Ullrich Wagner, volunteers who slept between two sessions of a number puzzle were nearly three times as likely to notice a hidden shortcut.</p><div class="zh">两条实验路线把这个想法推得更远。第一条是提示。如果志愿者在学习任务时有某种特别的气味在场，那么在慢波睡眠期再次呈现同样的气味，第二天的回忆会更好——Jan Born 的团队在 2007 年报告了这一效应，称之为&quot;靶向记忆再激活&quot;。第二条是小睡。Sara Mednick 与同事发现，约九十分钟、长到足以包含慢波睡眠的小睡，能改善一项在整日测试中通常下滑的视觉任务的表现。睡眠似乎也有助于顿悟：在 Ullrich Wagner 2004 年的一项研究中，在两次数字谜题之间睡过的人，发现隐藏捷径的可能性几乎是同样间隔里保持清醒者的三倍。</div><p class="zhread"><b>导读</b>证据段，两条线：气味提示（TMR）与九十分钟小睡，最后加一个&quot;三倍于发现捷径&quot;的顿悟实验。注意每个实验都带人名与年份，这正是判断题和摘要填空的定位锚。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="C" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">D</h3><p class="para">None of this makes sleep a guaranteed revision technique. Effect sizes in the cueing literature are modest, and several laboratories have failed to reproduce the original gains, possibly because the timing of the cue matters more than the smell. Much of the evidence comes from night-time studies that cannot separate the effect of sleep from the effect of the time of day, and many rely on small samples of healthy young adults. Sleeping tablets complicate the picture: benzodiazepines shorten slow-wave sleep, and if the mechanism above is right they should remove part of the benefit — a prediction with some support but little direct testing. Nor is a nap a substitute for a night. Ninety minutes may sharpen a skill; it does not restore the four or five cycles that a full night provides.</p><div class="zh">这一切都不能让睡眠变成万无一失的复习法。提示类研究的效应量不大，而且有几个实验室未能重现最初的增益，原因可能是提示的时机比气味本身更重要。许多证据来自夜间研究，而这类研究无法把睡眠的作用与一天中时间的作用分开；还有不少研究依赖健康年轻人的小样本。安眠药让情况更复杂：苯二氮䓬类会缩短慢波睡眠，如果上面的机制成立，它们就应当抵掉一部分收益——这一预测有一些支持，但几乎没有被直接检验。小睡也替代不了一整夜。九十分钟也许能让一项技能更锋利，却恢复不了一整夜提供的那四五个周期。</div><p class="zhread"><b>导读</b>全文的&quot;刹车&quot;段：效应量不大、重复失败、夜间研究分不清睡眠与时段、小样本、安眠药反证、小睡不等于整夜。判断题的第 2、4、5 题全落在这里，读时要盯住 failed / cannot separate / should remove 这些语气词。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="D" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">E</h3><p class="para">The practical implications are unglamorous. Adolescents&#x27; body clocks shift later, which is one reason several school districts that delayed the start of lessons reported better attendance and, in some studies, better grades. Shift workers who sleep in fragments get less slow-wave sleep than their hours in bed suggest. The all-night revision session, in other words, removes exactly the stage that the evidence credits with storing facts. What the research does not support is the fashion for measuring and optimising sleep with consumer devices, whose estimates of depth remain crude. The safer conclusion is the older one: sleep is not the absence of learning, but the part of learning that happens when the learner is not trying.</p><div class="zh">实际的启示并不光鲜。青少年的生物钟会往后移，这也是若干推迟上课时间的学区报告出勤率更好、在部分研究中成绩也更好的原因之一。睡眠被切成碎片的轮班工人，得到的慢波睡眠比他们在床上躺的小时数所暗示的要少。换句话说，通宵复习恰好移除了证据认为负责储存事实的那个阶段。研究不支持的，是当下用消费级设备测量并&quot;优化&quot;睡眠的风气——这些设备对深度的估计仍然粗糙。更稳妥的结论是更旧的那个：睡眠不是学习的缺席，而是学习者没有在努力时发生的那部分学习。</div><p class="zhread"><b>导读</b>落到可操作的层面（上学时间、轮班、通宵复习），然后反对&quot;用消费级设备优化睡眠&quot;的风气，最后以 not the absence of…, but the part of… 收尾——全文的立意句，也是最好用的写作句型。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="E" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h2 id="questions">题目 Questions</h2><blockquote>限时 20 分钟，一次做完，不要查词。做完再看答案。</blockquote><h4>Questions 1–5　判断题</h4><p>Do the following statements agree with the information given in the passage?</p><p>Write <strong>TRUE</strong> if the statement agrees with the information, <strong>FALSE</strong> if the statement contradicts the information, <strong>NOT GIVEN</strong> if there is no information on this.</p><ol><li>In the 1924 experiment, volunteers who slept remembered more syllables than those who stayed awake.　____</li><li>The passage says that REM sleep matters more than slow-wave sleep for remembering facts.　____</li><li>Students who sleep fewer than six hours a night do worse in examinations than those who sleep seven.　____</li><li>Every laboratory that has tried to repeat the smell-cueing effect has succeeded.　____</li><li>Sleeping tablets are described as likely to reduce the memory benefit of sleep.　____</li></ol><h4>Questions 6–9　表格填空</h4><p>Complete the table below. Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><div class="tw"><table><tr><th>Stage</th><th>When it occurs</th><th>What it appears to support</th></tr><tr><td>Slow-wave sleep</td><td>during the <strong>6</strong> ______ of the night</td><td>storage of facts, via the <strong>7</strong> ______</td></tr><tr><td>REM sleep</td><td>more of the second half of the night</td><td><strong>8</strong> ______ skills</td></tr><tr><td><strong>9</strong> ______</td><td>bursts during slow-wave sleep</td><td>replay of the day&#x27;s patterns</td></tr></table></div><h4>Questions 10–13　摘要填空</h4><p>Complete the summary below. Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><p>The evidence is suggestive rather than conclusive. In Wagner&#x27;s puzzle study, people who slept were almost three times as likely to find a hidden <strong>10</strong> ______. Cueing sleep with a smell helps, but several <strong>11</strong> ______ have failed to repeat the result. Because benzodiazepines shorten slow-wave sleep, they may remove part of the benefit. The writer&#x27;s conclusion is that sleep is not a passive <strong>12</strong> ______ but an active process — and that consumer devices which claim to measure sleep <strong>13</strong> ______ are not yet reliable.</p></article>
+</main>
+<div class="answers" id="answers"><h2>答案与解析 Answers</h2><p><strong>1. TRUE　2. FALSE　3. NOT GIVEN　4. FALSE　5. TRUE　6. first half　7. hippocampus　8. procedural　9. spindles　10. shortcut　11. laboratories　12. absence　13. depth</strong></p><h4>1–5 判断题</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>1</td><td><strong>TRUE</strong></td><td>A 段 <em>The sleepers forgot far less … those who had slept recalled roughly <strong>twice as many</strong> syllables</em></td><td>与题干&quot;睡得多的记得多&quot;一致。</td></tr><tr><td>2</td><td><strong>FALSE</strong></td><td>B 段 <em>slow-wave sleep … transfer memories into longer-term storage</em>；<em>REM sleep … has been linked instead to <strong>procedural skills</strong></em></td><td>原文说事实类记忆靠慢波、技能靠 REM，题干把两者对调，直接矛盾。</td></tr><tr><td>3</td><td><strong>NOT GIVEN</strong></td><td>全文没有出现&quot;六小时 / 七小时&quot;与&quot;考试成绩&quot;的对比</td><td>文中提到的是 <em>better attendance</em> 与 <em>better grades</em> 关联的是<strong>推迟上课时间</strong>，不是睡眠时长与考试的剂量关系。典型&quot;看似合理但未提及&quot;。</td></tr><tr><td>4</td><td><strong>FALSE</strong></td><td>D 段 <em>several laboratories have <strong>failed to reproduce</strong> the original gains</em></td><td>&quot;every … has succeeded&quot; 与 &quot;several failed&quot; 直接矛盾。</td></tr><tr><td>5</td><td><strong>TRUE</strong></td><td>D 段 <em>benzodiazepines shorten slow-wave sleep, and … they <strong>should remove part of the benefit</strong></em></td><td>与题干一致，注意原文用 should 表推断，题干用 likely 与之对应。</td></tr></table></div><blockquote><strong>判断题铁律</strong>：只有原文与题干<strong>互相矛盾</strong>才选 FALSE；原文&quot;没提、或提的是别的维度&quot;一律 NOT GIVEN。第 3 题最容易误选 TRUE——它符合常识，但文章没有给这个数据。</blockquote><h4>6–9 表格填空</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th></tr><tr><td>6</td><td><strong>first half</strong></td><td><em>slow-wave sleep, which dominates the <strong>first half</strong> of the night</em></td></tr><tr><td>7</td><td><strong>hippocampus</strong></td><td><em>the <strong>hippocampus</strong> … replays the patterns of the previous day</em>；<em>appears to transfer memories into longer-term storage</em></td></tr><tr><td>8</td><td><strong>procedural</strong></td><td><em>REM sleep … linked instead to <strong>procedural skills</strong></em></td></tr><tr><td>9</td><td><strong>spindles</strong></td><td><em>brief bursts of activity called <strong>spindles</strong></em>（与 slow oscillations 同为爆发式活动）</td></tr></table></div><blockquote>表格填空先看<strong>行标题</strong>再定位：这一列问的是&quot;哪一段提供什么支持&quot;，所以答案必然在 B 段；顺序与原文一致，第 9 题只要认出 <em>bursts</em> 对应 spindles 即可。</blockquote><h4>10–13 摘要填空</h4><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th></tr><tr><td>10</td><td><strong>shortcut</strong></td><td><em>nearly three times as likely to notice a hidden <strong>shortcut</strong></em></td></tr><tr><td>11</td><td><strong>laboratories</strong></td><td><em>several <strong>laboratories</strong> have failed to reproduce the original gains</em></td></tr><tr><td>12</td><td><strong>absence</strong></td><td><em>sleep is not the <strong>absence</strong> of learning</em></td></tr><tr><td>13</td><td><strong>depth</strong></td><td><em>consumer devices, whose estimates of <strong>depth</strong> remain crude</em></td></tr></table></div><blockquote>摘要填空三件事：① 预判词性（10 名词、11 名词复数、12 名词、13 名词）；② 抓同义改写（<em>failed to repeat</em> ↔ <em>have failed to reproduce</em>）；③ 抄原文原词，<strong>不要改词形</strong>（laboratories 不能写成 labs）。</blockquote><h2>核心词块 Vocabulary</h2><ul class=""><li><strong>consolidate</strong> /kənˈsɒlɪdeɪt/ v. 巩固、加固（记忆、地位） — <em>Repeating a word aloud helps consolidate it.</em></li><li><strong>hippocampus</strong> /ˌhɪpəˈkæmpəs/ n. 海马体（大脑中负责新记忆的结构） — <em>The hippocampus registers an experience before the cortex stores it.</em></li><li><strong>replay</strong> /ˌriːˈpleɪ/ v. （神经层面）重放、回放 — <em>The same cells replay the route during sleep.</em></li><li><strong>oscillation</strong> /ˌɒsɪˈleɪʃn/ n. 振荡、波动 — <em>Slow oscillations coordinate activity across the cortex.</em></li><li><strong>spindle</strong> /ˈspɪndl/ n. （脑电）纺锤波；纺锤 — <em>Spindles appear in brief bursts during deep sleep.</em></li><li><strong>procedural</strong> /prəˈsiːdʒərəl/ adj. 程序性的（技能类记忆） — <em>Procedural knowledge, such as cycling, is hard to put into words.</em></li><li><strong>reactivation</strong> /riˌæktɪˈveɪʃn/ n. 重新激活 — <em>Targeted memory reactivation uses a smell as a cue.</em></li><li><strong>cue</strong> /kjuː/ n. 提示、线索；v. 提示 — <em>A familiar sound can act as a cue for an entire episode.</em></li><li><strong>benzodiazepine</strong> /ˌbenzəʊdaɪˈæzəpiːn/ n. 苯二氮䓬类（安眠/镇静药） — <em>Benzodiazepines shorten the deepest stage of sleep.</em></li><li><strong>fragment</strong> /ˈfræɡmənt/ n. 碎片；v. 使碎裂 — <em>Shift work fragments sleep into short blocks.</em></li><li><strong>insight</strong> /ˈɪnsaɪt/ n. 洞察、顿悟 — <em>The puzzle was solved by insight rather than by calculation.</em></li><li><strong>crude</strong> /kruːd/ adj. 粗糙的、不精确的 — <em>Consumer devices give only a crude estimate of sleep depth.</em></li></ul><p><strong>文化补充</strong>：<em>targeted memory reactivation</em>（靶向记忆再激活）在中文媒体里常被译作&quot;睡眠学习法&quot;，其实它只在<strong>已经学过之后</strong>、 在慢波睡眠期用气味或声音<strong>提示</strong>，才可能提高第二天的回忆——它不是&quot;睡着也能背单词&quot;。写作里若要引用，请写成 <em>cueing during sleep</em>，别写成 <em>learning in sleep</em>。</p><h2>句型库 Sentence Patterns</h2><p>写作可迁移的 5 个结构（配中译，方便回译练习）：</p><ol><li><strong>Sleep is the one behaviour we cannot opt out of.</strong></li></ol><p>睡眠是我们唯一无法退出的行为。→ <code>the one X we cannot opt out of</code> 用于强调某事物的不可回避性，比 <em>everyone has to</em> 更有分量。</p><ol><li><strong>The result has been repeated hundreds of times since.</strong></li></ol><p>此后这个结果被重复了数百次。→ <code>has been repeated N times since</code> 是给证据&quot;定级&quot;的句子，写论文/报告时极好用。</p><ol><li><strong>None of this makes sleep a guaranteed revision technique.</strong></li></ol><p>这一切都不能让睡眠变成万无一失的复习法。→ <code>None of this makes X a Y</code> 用于在罗列好处之后踩一脚刹车，避免绝对化。</p><ol><li><strong>Nor is a nap a substitute for a night.</strong></li></ol><p>小睡也替代不了一整夜。→ <code>Nor is A a substitute for B</code>（倒装 + substitute for），让步段的反击句。</p><ol><li><strong>Sleep is not the absence of learning, but the part of learning that happens when the learner is not trying.</strong></li></ol><p>睡眠不是学习的缺席，而是学习者&quot;没有在努力&quot;时发生的那部分学习。→ <code>not the absence of A, but the part of A that…</code> 结尾抬高立意时最好用的一类结构。</p><h2>今日输出任务 Output</h2><ul class="tasks"><li class="task"><label><input type="checkbox"> <span><strong>听</strong>：盲听第 1 遍，记下听到的<strong>年份</strong>（1924 / 1990s / 2004 / 2007）；第 2 遍把它们各自对应到人名或实验。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>读</strong>：精读 A–E，用一句话说清 B 段&quot;两段夜晚分工&quot;（慢波 vs REM）；圈出所有 <em>however / but / nor</em>。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>跟读</strong>：慢速音频逐句 shadowing 3 遍，重点跟 D 段连续三个限定句的节奏。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>说</strong>：用 2 分钟回答 <em>Describe a time when you slept badly and how it affected you.</em>（Part 2），必须用上 <em>consolidate / fragment / insight</em> 中的两个，录音回听。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>写</strong>：100 词主体段——<em>Some people believe schools should start lessons later for teenagers. To what extent do you agree?</em> 至少用上句型 3 和句型 4。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>背</strong>：只背 5 个句型 + 6 个词块；整篇背诵迁移率极低，考场套用会被判 memorised。</span></label></li></ul><blockquote><strong>明天早上 10 分钟复习</strong>：重听慢速音频的 B、D 两段，口头复述&quot;慢波睡眠做了什么 / 为什么不能把睡眠当复习捷径&quot;。</blockquote><p><em>说明：本文为雅思风格教学改写文本，文中具体数字与年份仅为阅读训练设置，写作引用时请自行核实来源。</em></p></div>
+</div>
+<button class="toggle" title="展开答案、原文译文与默写框（快捷键 A）">显示答案 ✓</button>
+<script>
+const KEY='ielts30d:'+document.body.dataset.day;
+document.querySelectorAll('ul.tasks input').forEach((el,i)=>{
+  el.checked = localStorage.getItem(KEY+':'+i)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(KEY+':'+i, el.checked?'1':'0'));
+});
+const box=document.querySelector('.answers'), btn=document.querySelector('.toggle');
+function setAns(on){
+  box.classList.toggle('on',on);
+  document.body.classList.toggle('showzh',on);
+  btn.textContent=on?'隐藏答案':'显示答案 ✓';
+  btn.title=on?'收起答案、原文译文与默写框':'展开答案、原文译文与默写框（快捷键 A）';
+}
+btn.addEventListener('click',()=>setAns(!box.classList.contains('on')));
+const typing=el=>el.tagName==='INPUT'||el.tagName==='TEXTAREA';
+document.addEventListener('keydown',e=>{
+  if((e.key==='a'||e.key==='A')&&!typing(e.target)){setAns(!box.classList.contains('on'));}
+});
+
+/* ---- 每段抄写 / 默写框：自动保存 ---- */
+document.querySelectorAll('textarea[data-copy]').forEach(t=>{
+  const k='ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy;
+  try{t.value=localStorage.getItem(k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value);}catch(e){}});
+});
+document.querySelectorAll('.copy-clr').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const t=b.closest('.copy').querySelector('textarea');
+    t.value='';
+    try{localStorage.removeItem('ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy);}catch(e){}
+    t.focus();
+  });
+});
+
+/* ---- 第一遍做题倒计时（快捷键 T） ---- */
+(()=>{
+  const box=document.getElementById('tWrap'); if(!box) return;
+  const limit=(parseInt(box.dataset.limit,10)||1200)*1000;
+  const clock=document.getElementById('tClock'), go=document.getElementById('tGo'),
+        reset=document.getElementById('tReset'), hint=document.getElementById('tHint');
+  const KEY2='ielts30d:timer:'+document.body.dataset.day;
+  let endAt=0, left=limit, running=false, tid=null, beeped=false;
+
+  const fmt=ms=>{const s=Math.max(0,Math.round(ms/1000));
+    return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+
+  function paint(){
+    const ms = running ? endAt-Date.now() : left;
+    clock.textContent=fmt(ms);
+    box.classList.toggle('warn', ms<=300000 && ms>0);
+    box.classList.toggle('done', ms<=0);
+    if(ms<=0 && !beeped){beeped=true; if(running){clearInterval(tid);tid=null;running=false;left=0;
+      go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案';} beep();}
+  }
+  function beep(){
+    try{
+      const C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+      const ctx=new C();
+      [0,0.3,0.6].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value = i===2?1046:880;
+        o.connect(g); g.connect(ctx.destination);
+        const at=ctx.currentTime+t;
+        g.gain.setValueAtTime(0.0001,at);
+        g.gain.exponentialRampToValueAtTime(0.2,at+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001,at+0.26);
+        o.start(at); o.stop(at+0.28);
+      });
+      setTimeout(()=>{try{ctx.close();}catch(e){}},1600);
+    }catch(e){}
+  }
+  function save(){
+    try{localStorage.setItem(KEY2,JSON.stringify({left: running?endAt-Date.now():left, run:running, at:Date.now()}));}catch(e){}
+  }
+  function start(){
+    if(running || left<=0) return;
+    running=true; beeped=false; endAt=Date.now()+left;
+    go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+    clearInterval(tid); tid=setInterval(paint,250); paint(); save();
+  }
+  function pause(){
+    if(!running) return;
+    running=false; left=Math.max(0,endAt-Date.now());
+    clearInterval(tid); tid=null;
+    go.textContent = left>0 ? '继续' : '已结束';
+    hint.textContent = left>0 ? '已暂停 · 按 T 或点继续' : '时间到 · 停笔，对答案';
+    paint(); save();
+  }
+  function restore(){
+    try{
+      const raw=localStorage.getItem(KEY2); if(!raw) return;
+      const s=JSON.parse(raw);
+      if(s.run){
+        const ms=s.left-(Date.now()-s.at);
+        left=Math.max(0,ms);
+        if(left>0){ running=true; beeped=false; endAt=Date.now()+left;
+          go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+          tid=setInterval(paint,250); }
+        else { beeped=true; go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案'; }
+      }else if(typeof s.left==='number'){
+        left=s.left;
+        go.textContent = left<=0 ? '已结束' : (left<limit ? '继续' : '开始');
+        if(left<=0){ beeped=true; hint.textContent='时间到 · 停笔，对答案'; }
+      }
+      paint();
+    }catch(e){}
+  }
+  go.addEventListener('click',()=> running?pause():start());
+  reset.addEventListener('click',()=>{
+    clearInterval(tid); tid=null; running=false; beeped=false; left=limit;
+    go.textContent='开始'; hint.textContent='第一遍限时做题';
+    try{localStorage.removeItem(KEY2);}catch(e){}
+    paint();
+  });
+  document.addEventListener('keydown',e=>{
+    if((e.key==='t'||e.key==='T') && !typing(e.target) && !e.metaKey && !e.ctrlKey){
+      running?pause():start();
+    }
+  });
+  paint(); restore();
+})();
+</script>
+</body></html>
