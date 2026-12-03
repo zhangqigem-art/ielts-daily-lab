@@ -1,0 +1,15 @@
+# 可重生成的中间产物
+**/_pages/
+**/.build_*/
+__pycache__/
+*.pyc
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+~$*
+
+# 说明：audio/*.mp3 与 lesson_bilingual.pdf/docx 是交付物，默认入库；
+# 若仓库变大，可放开下面两行，把它们改为本地生成。
+# **/audio/*.mp3
+# **/lesson_bilingual.docx

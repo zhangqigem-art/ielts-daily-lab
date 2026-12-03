@@ -1,0 +1,10 @@
+# 文本统一用 LF（Windows 上也不要在仓库里存 CRLF，避免整库 diff 噪音）
+* text=auto eol=lf
+
+# 二进制：不要做行尾转换
+*.mp3 binary
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.woff binary
