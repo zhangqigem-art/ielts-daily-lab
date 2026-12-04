@@ -13,3 +13,9 @@ desktop.ini
 # 若仓库变大，可放开下面两行，把它们改为本地生成。
 # **/audio/*.mp3
 # **/lesson_bilingual.docx
+
+# ��ͼ/��ʱע���ļ�
+**/_shot*.png
+**/_ans.html
+**/_inject.py
+**/_check*.py
