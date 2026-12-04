@@ -14,7 +14,7 @@ desktop.ini
 # **/audio/*.mp3
 # **/lesson_bilingual.docx
 
-# ��ͼ/��ʱע���ļ�
+# 截图与临时注入/校验脚本（质检时生成，不入库）
 **/_shot*.png
 **/_ans.html
 **/_inject.py
