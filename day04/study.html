@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day04 · IELTS 精读听力</title>
+<style>
+:root{
+  --paper:#f7f3ec; --card:#fffdf9; --ink:#1f1c18; --mid:#5d554b; --faint:#8d8478;
+  --line:#e2d9cb; --accent:#9d4b2c; --accent-soft:#f2e4d9;
+  --serif:"Georgia","Iowan Old Style","Songti SC","Times New Roman",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 120px}
+header.top{padding:52px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-family:var(--serif);font-size:1.95rem;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--mid);font-size:.9rem;margin:0;line-height:2.05}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;letter-spacing:.06em}
+nav a{color:var(--faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{font-family:var(--serif);font-size:1.28rem;margin:56px 0 18px;padding-bottom:10px;
+  border-bottom:1px solid var(--line)}
+h3{font-size:.95rem;margin:28px 0 10px;color:var(--accent);letter-spacing:.04em}
+h4{font-size:.9rem;margin:26px 0 10px;color:var(--mid);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 16px;font-size:1rem}
+.article{font-family:var(--serif);font-size:1.085rem;line-height:1.95;margin-top:26px}
+.plabel{font-family:var(--sans);font-size:.72rem;font-weight:700;color:#fff;background:var(--accent);
+  width:22px;height:22px;line-height:22px;text-align:center;border-radius:3px;margin:34px 0 -4px}
+.para{margin-bottom:14px}
+.para:hover{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 65%)}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--card);border-left:3px solid var(--accent);
+  color:var(--mid);font-size:.92rem;border-radius:0 4px 4px 0}
+code{background:#efe8dc;padding:1px 5px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.89rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f1e9dd;font-weight:600;color:var(--mid);white-space:nowrap}
+ul,ol{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px;font-size:.97rem}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks li{margin-bottom:12px}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:.97rem}
+ul.tasks input{margin-top:6px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+ul.tasks input:checked+span{color:var(--faint);text-decoration:line-through}
+.player{position:sticky;top:0;z-index:9;background:rgba(247,243,236,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.player .wrap{padding-bottom:0;max-width:none}
+.tracks{display:flex;gap:12px;row-gap:10px;flex-wrap:wrap;align-items:center}
+.track{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 12px}
+.track span{font-size:.76rem;color:var(--mid);white-space:nowrap}
+.track b{font-size:.78rem;font-weight:600;white-space:nowrap}
+audio{height:30px;width:180px;flex:none}
+.answers{display:none}
+.answers.on{display:block}
+/* ---- 答案模式：原文下方补中文 + 抄写/默写框 ---- */
+.zh,.zhread,.copy{display:none}
+body.showzh .zh{display:block;margin:-2px 0 14px;padding:10px 14px;background:var(--card);
+  border-left:2px solid var(--accent-soft);color:var(--mid);font-family:var(--sans);
+  font-size:.93rem;line-height:1.85;border-radius:0 3px 3px 0}
+body.showzh .zhread{display:block;margin:-6px 0 18px;color:var(--faint);font-size:.82rem;
+  line-height:1.75}
+body.showzh .zhread b{color:var(--accent);font-weight:600;margin-right:8px;letter-spacing:.08em}
+body.showzh .copy{display:block;margin:0 0 26px}
+.copy summary{cursor:pointer;font-size:.82rem;color:var(--faint);letter-spacing:.04em;
+  list-style:none;padding:5px 0}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary::before{content:"▸ ";color:var(--accent)}
+.copy[open] summary::before{content:"▾ "}
+.copy summary:hover{color:var(--accent)}
+.copy textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;font-family:var(--serif);
+  font-size:1rem;line-height:2.05;color:var(--ink);border:1px solid var(--line);border-radius:4px;
+  resize:vertical;min-height:132px;
+  background:repeating-linear-gradient(var(--card) 0 40px,var(--line) 40px 41px)}
+.copy textarea:focus{outline:none;border-color:var(--accent)}
+.copy-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;
+  font-size:.74rem;color:var(--faint)}
+.copy-clr{border:1px solid var(--line);background:transparent;color:var(--faint);border-radius:999px;
+  padding:3px 12px;font-size:.74rem;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.copy-clr:hover{color:var(--accent);border-color:var(--accent)}
+.toggle{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:12px 20px;font-size:.85rem;letter-spacing:.04em;cursor:pointer;
+  box-shadow:0 6px 20px rgba(157,75,44,.28);font-family:var(--sans)}
+.toggle:hover{background:#863d22}
+/* ---- 第一遍做题倒计时 ---- */
+.timer{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 15px;
+  transition:border-color .25s,background .25s}
+.t-clock{font-family:var(--serif);font-size:1.06rem;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;min-width:60px;text-align:center}
+.timer.warn{border-color:#d9a273;background:#fdf5ec}
+.timer.warn .t-clock{color:#b3541e}
+.timer.done{border-color:#b23a2e;background:#fbeeec;animation:tick-pulse 1.05s ease-in-out 2}
+.timer.done .t-clock{color:#b23a2e}
+@keyframes tick-pulse{50%{transform:scale(1.035)}}
+.t-btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.78rem;letter-spacing:.03em;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.t-btn:hover{background:#863d22}
+.t-btn.ghost{background:transparent;color:var(--faint);border:1px solid var(--line);padding:5px 12px}
+.t-btn.ghost:hover{color:var(--accent);border-color:var(--accent);background:transparent}
+.t-hint{font-size:.72rem;color:var(--faint);white-space:nowrap;padding-right:2px}
+@media (max-width:700px){.track audio{width:132px}h1{font-size:1.5rem}.article{font-size:1rem}
+  .t-hint{display:none}.timer{margin-left:0;width:100%;justify-content:space-between}}
+@media print{.toggle,.player,nav,.copy{display:none}.answers{display:block}
+  body.showzh .zh,body.showzh .zhread{display:block}}
+</style></head>
+<body data-day="day04">
+<div class="player"><div class="wrap"><div class="tracks"><div class="track"><b>正常语速</b><audio controls preload="none" src="audio/day04_listen.mp3"></audio><span>盲听 + 精听</span></div><div class="track"><b>慢速</b><audio controls preload="none" src="audio/day04_slow.mp3"></audio><span>跟读 / 听写</span></div><div class="track"><b>词块</b><audio controls preload="none" src="audio/day04_vocab.mp3"></audio><span>跟读记忆</span></div><div class="timer" id="tWrap" data-limit="1200" title="快捷键 T：开始 / 暂停"><span class="t-clock" id="tClock">20:00</span><button class="t-btn" id="tGo">开始</button><button class="t-btn ghost" id="tReset">重置</button><span class="t-hint" id="tHint">第一遍限时做题</span></div></div></div></div>
+<div class="wrap">
+<header class="top">
+<h1>Day 04 · Who Pollinates the Almond Bloom</h1><p class="lede"><strong>雅思学术类 · 每日精读听力计划 · 第 4 天</strong><br>题材：农业 / 生态 / 公共政策　｜　题型：段落标题匹配 + 匹配特征 + 单选<br>建议用时 100 分钟（做题 20 分钟 + 精读与跟读 80 分钟）</p>
+<nav><a href="#article">文章</a><a href="#questions">做题</a><a href="#answers">解析</a>
+<a href="#vocab">词块</a><a href="#patterns">句型</a><a href="#output">今日输出</a></nav>
+</header>
+<main>
+<article class="article" id="article"><h3 class="plabel">A</h3><p class="para">Every February the almond orchards of California&#x27;s Central Valley turn white, and for three weeks the region becomes the largest managed pollination event on earth. Somewhere between 1.6 and 1.8 million hives are trucked in from as far away as Florida and Maine, parked in rows between the trees and opened. Nothing else in agriculture moves on that scale. Almonds are extreme but not unique: roughly three-quarters of the world&#x27;s leading food crops benefit from animal pollination, and for a minority — apples, cocoa, coffee, many berries — the harvest depends on it. It is therefore no surprise that when bees began dying in numbers in the mid-2000s, the story travelled faster than the science.</p><div class="zh">每年二月，加州中央谷地的杏园会白成一片，而在那三个星期里，这一带成了地球上规模最大的一次人工授粉活动。大约一百六十万到一百八十万箱蜂从远至佛罗里达和缅因的地方用卡车运来，在树行之间排成行，然后开箱。农业里没有别的事情以这种规模移动。杏是极端例子，但并不唯一：世界上主要粮食作物中约四分之三受益于动物授粉，而对少数几种——苹果、可可、咖啡、许多浆果——收成直接依赖它。因此，当蜜蜂在 2000 年代中期开始大量死亡时，故事跑得比科学更快，一点也不令人意外。</div><p class="zhread"><b>导读</b>用一个具体的季节场景定位（加州杏园白成一片、三周内 170 万箱蜂），再用&quot;其他农业没有这种规模&quot;把个案抬成普遍问题，最后一句 not…but 的反面——&quot;故事的传播速度超过科学&quot;——是全篇的论点引子。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="A" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">B</h3><p class="para">The alarm was christened colony collapse disorder in 2006, when American beekeepers reported hives emptying within weeks, the workers gone and the queen left behind. Newspapers reached for the word mystery; documentaries reached for the word collapse. The numbers told a more mixed story. Colony counts in the United States fell sharply in the winters that followed, then steadied, and beekeepers rebuilt by splitting hives rather than waiting for them to recover on their own. Globally, the number of managed colonies has risen over the same period. What had changed was not the total but the terms of trade. Honey had long been the product and pollination the by-product; as cheap imports cut honey prices, renting hives out became the real business, and the health of the colonies began to set the price of a service farmers cannot easily replace.</p><div class="zh">这场警报在 2006 年被命名为&quot;蜂群崩溃症&quot;——美国养蜂人报告蜂箱在数周内空掉，工蜂不见踪影，只剩蜂王。报纸用上了&quot;谜&quot;这个词，纪录片用上了&quot;崩溃&quot;这个词。但数据讲的故事要复杂一些。美国蜂群数量在随后的几个冬天大幅下降，之后趋于稳定，而养蜂人是靠分箱繁殖把数量补回来的，不是等蜂群自己恢复。同一时期，全球人工饲养的蜂群总数是上升的。改变的并不是总量，而是交易的条件。长期以来蜂蜜是产品、授粉是副产品；随着廉价进口压低蜂蜜价格，出租蜂箱成了真正的主业，蜂群的健康状况于是开始决定一项农民难以替代的服务的价格。</div><p class="zhread"><b>导读</b>媒体叙事与数据的分歧段。关键词是 <em>mixed story</em> 与 <em>not the total but the terms of trade</em>：蜂群总数没有崩，变的是&quot;蜂蜜是产品、授粉是副产品&quot;这套旧关系被倒过来了。段落标题题的第一题几乎完全靠这两句。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="B" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">C</h3><p class="para">Meanwhile, ecologists were looking away from the hives. In field after field they counted the insects that actually visited flowers and compared yield with distance from semi-natural habitat. The results were consistent enough to be uncomfortable. Wild bees and hoverflies often pollinate more effectively per visit than honeybees, and in several studies a diverse community of them raised yields more than adding hives did. Their advantage is timing and fidelity: some species forage in cold, windy weather when honeybees stay home, and many remain loyal to one crop while honeybees wander. The sting is that these species depend on hedgerows, field margins and unsprayed strips — precisely the land that consolidation tends to remove.</p><div class="zh">与此同时，生态学家把目光从蜂箱上移开了。在一块又一块田里，他们数真正访花的昆虫，并把产量与&quot;离半自然生境有多远&quot;作比较。结果的一致程度已经高到让人不安。野蜂与食蚜蝇每次访问的授粉效率往往高于蜜蜂，而且有几项研究显示，一个多样化的野虫群落带来的增产，比增加蜂箱更多。它们的优势在于时机与专一：有些物种在寒冷多风的天气里照样觅食，而蜜蜂这时留在巢里；许多物种对单一作物保持忠诚，蜜蜂则会四处游走。要命的是，这些物种依赖树篱、田边和未喷药的地带——恰恰是集约化经营倾向于清除掉的土地。</div><p class="zhread"><b>导读</b>视角从蜂箱转向野地。三件事要抓住：野蜂&quot;每次访问的效率&quot;更高、多样性群体的增产效果强于加蜂箱、以及它们依赖的恰恰是集约化在消灭的东西（树篱、田边、未喷药地带）。匹配特征题里&quot;哪个群体&quot;那题就落在这里。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="C" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">D</h3><p class="para">The search for a culprit has been harder than the headlines implied. Neonicotinoids, insecticides applied as seed coatings and taken up by the whole plant, were the obvious suspect, and laboratory studies showed effects on navigation and reproduction at very low doses. Field trials were less conclusive, because colonies forage across kilometres of mixed landscape and because the treatments rarely occur alone. Regulators in the European Union restricted three of the compounds in 2013 and banned outdoor use of them in 2018, on precautionary grounds rather than proof of harm at field levels. Parasitologists, for their part, point at a simpler villain. The Varroa mite, a blood-feeding parasite that arrived from Asia, weakens immune systems and spreads deformed-wing virus; most researchers now regard it, together with the viruses it carries, as the largest single cause of colony loss. Pesticides may make that worse; they rarely cause it alone.</p><div class="zh">寻找元凶比新闻标题所暗示的要难。新烟碱类杀虫剂以种子包衣的方式施用、被整株植物吸收，是显然的嫌疑对象；实验室研究显示，即使在极低剂量下也会影响蜜蜂的导航与繁殖。田间试验的结论则没那么确定，因为蜂群要在数公里的混合景观中觅食，而且这些处理很少单独出现。欧盟监管机构在 2013 年限制了三种该类化合物，2018 年禁止了它们的户外使用，依据的是预防原则，而不是田间危害已被证明。寄生虫学家则指向一个更简单的反派。瓦螨是一种来自亚洲的吸血寄生虫，它会削弱免疫系统并传播残翅病毒；如今多数研究者把它、连同它携带的病毒，视为蜂群损失最大的单一原因。农药也许会让情况更糟，但很少单独造成损失。</div><p class="zhread"><b>导读</b>全文的&quot;证据审查&quot;段，走三步：新烟碱是显然的嫌疑（实验室有效应）、田间试验不够确定（蜂群活动范围太大、处理很少单独出现）、另一个更简单的元凶（瓦螨与它携带的病毒）。标题题的答案就是这三步合成的&quot;怀疑强、证据弱&quot;。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="D" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">E</h3><p class="para">Policy has begun to respond in the least glamorous way: by paying for habitat. Flower strips along field edges, hedgerow restoration and reduced mowing are cheap next to the cost of trucking hives across a continent, and they support the resident species that do the early-season work. In some regions farmers now buy pollination as an input, with a contract and a price, which has made the shortage visible in a way that a dying insect never did. The honest reading of the evidence is that there is no single collapse to be reversed. There is a gradual narrowing of the pollinator community, driven by monoculture, lost margins and imported parasites, and a managed species whose numbers can be propped up only by moving it constantly. The insurance against a bad year is not one strong colony but many kinds of insects.</p><div class="zh">政策开始以最不体面的方式作出回应：为栖息地付钱。田边花带、树篱修复和减少割草，与把蜂箱运过整个大陆的成本相比都很便宜，而且它们支持的是那些做早季工作的常驻物种。在一些地区，农民如今把授粉当作一种投入品来购买，有合同、有价格，这让短缺以某种方式变得可见——而一只垂死的昆虫从来做不到这一点。对证据最诚实的解读是：并没有某一次&quot;崩溃&quot;可以被挽回。真正发生的是授粉昆虫群落的逐渐收窄，推手是单一种植、消失的田边和外来寄生虫；与此同时，有一个被人工管理的物种，只能靠不停搬迁才撑得住数量。抵御坏年景的保险，不是一群强壮的蜂，而是许多种昆虫。</div><p class="zhread"><b>导读</b>政策段，最不体面但最有效的办法是&quot;为栖息地付费&quot;，把授粉变成有合同有价格的投入品。结尾两句是全篇立意：没有单一崩溃可挽回，只有群落的逐渐收窄；抵御坏年景的保险不是一群强蜂，而是许多种昆虫。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="E" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h2 id="questions">题目 Questions</h2><blockquote>限时 20 分钟，一次做完，不要查词。做完再看答案。</blockquote><h3>Questions 1–4</h3><p>Choose the correct heading for paragraphs <strong>B–E</strong> from the list of headings below. Write the correct number <strong>i–vii</strong>.</p><div class="tw"><table><tr><th>标题</th><th></th></tr><tr><td>i</td><td>A market that grew out of a shortage</td></tr><tr><td>ii</td><td>Wild insects matter more than the hive count suggests</td></tr><tr><td>iii</td><td>A scare that outran the data</td></tr><tr><td>iv</td><td>Strong suspicion, weak proof</td></tr><tr><td>v</td><td>Cheap fixes that outperform grand ones</td></tr><tr><td>vi</td><td>Why one crop cannot pollinate itself</td></tr><tr><td>vii</td><td>The cost of moving bees by truck</td></tr></table></div><ol><li>Paragraph <strong>B</strong> ______</li><li>Paragraph <strong>C</strong> ______</li><li>Paragraph <strong>D</strong> ______</li><li>Paragraph <strong>E</strong> ______</li></ol><h3>Questions 5–9</h3><p>Look at the following statements and the list of <strong>groups</strong> below. Match each statement with the correct group, <strong>A–E</strong>.</p><div class="tw"><table><tr><th>组别</th><th></th></tr><tr><td>A</td><td>commercial beekeepers</td></tr><tr><td>B</td><td>almond growers in California</td></tr><tr><td>C</td><td>researchers studying wild pollinators</td></tr><tr><td>D</td><td>parasitologists</td></tr><tr><td>E</td><td>European Union regulators</td></tr></table></div><ol><li>They now earn more from renting hives than from selling honey. ______</li><li>Their costs rise when hives are scarce and have to be brought from far away. ______</li><li>They found that one wild species can be a more efficient pollinator per visit than a managed colony. ______</li><li>They regard a single blood-feeding organism as the main cause of colony losses. ______</li><li>They restricted a class of insecticides even though field-level harm was not proven. ______</li></ol><h3>Questions 10–13</h3><p>Choose the correct letter, <strong>A</strong>, <strong>B</strong>, <strong>C</strong> or <strong>D</strong>.</p><p><strong>10.</strong> What does the writer suggest about the phrase &quot;colony collapse disorder&quot;?</p><ul class=""><li>A It accurately described the losses recorded in 2006.</li><li>B It became a media label that was larger than the measured losses.</li><li>C It was invented by scientists to attract research funding.</li><li>D It referred only to the collapse of wild bee populations.</li></ul><p><strong>11.</strong> The almond bloom is used in the passage to show</p><ul class=""><li>A how profitable beekeeping has become.</li><li>B why honey imports damaged American agriculture.</li><li>C how concentrated pollination demand can be in time and place.</li><li>D that orchards can be pollinated without insects.</li></ul><p><strong>12.</strong> According to paragraph C, flower strips and hedgerows help mainly because they</p><ul class=""><li>A attract more honeybees from distant hives.</li><li>B support insects that live in the area all year.</li><li>C reduce the amount of pesticide a farmer must buy.</li><li>D allow growers to reduce the number of hives they rent.</li></ul><p><strong>13.</strong> Which of the following best summarises the writer&#x27;s conclusion?</p><ul class=""><li>A Colony collapse disorder has been solved by regulation.</li><li>B Honeybees will soon be replaced by wild species.</li><li>C The main risk is uniformity, not one single cause.</li><li>D Farmers should stop planting almonds in California.</li></ul></article>
+</main>
+<div class="answers" id="answers"><h2>答案与解析 Answers</h2><h3>配标题 1–4</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>1</td><td><strong>iii</strong></td><td>B 段 <em>Newspapers reached for the word mystery … The numbers told a more mixed story</em></td><td>先说媒体用词夸张，再说数字&quot;更复杂&quot;，正是&quot;惊吓跑在数据前面&quot;。</td></tr><tr><td>2</td><td><strong>ii</strong></td><td>C 段 <em>Wild bees and hoverflies often pollinate more effectively per visit than honeybees … a diverse community … raised yields more than adding hives did</em></td><td>全段在讲野生昆虫的效率，标题&quot;野虫比蜂箱数量更重要&quot;直接对应。</td></tr><tr><td>3</td><td><strong>iv</strong></td><td>D 段 <em>were the obvious suspect … Field trials were less conclusive … on precautionary grounds rather than proof of harm</em></td><td>怀疑很强、证据很弱——&quot;precautionary rather than proof&quot;是关键词。</td></tr><tr><td>4</td><td><strong>v</strong></td><td>E 段 <em>the least glamorous way: by paying for habitat … cheap next to the cost of trucking hives</em></td><td>花带、树篱便宜且有效，对应&quot;cheap fixes outperform grand ones&quot;。</td></tr></table></div><h3>匹配特征 5–9</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th></tr><tr><td>5</td><td><strong>A</strong></td><td><em>renting hives out became the real business</em>（此前 <em>Honey had long been the product and pollination the by-product</em>）</td></tr><tr><td>6</td><td><strong>B</strong></td><td><em>the price of a service farmers cannot easily replace</em>；A 段 <em>trucked in from as far away as Florida and Maine</em></td></tr><tr><td>7</td><td><strong>C</strong></td><td><em>Wild bees and hoverflies often pollinate more effectively per visit than honeybees</em></td></tr><tr><td>8</td><td><strong>D</strong></td><td><em>The Varroa mite … most researchers now regard it … as the largest single cause of colony loss</em></td></tr><tr><td>9</td><td><strong>E</strong></td><td><em>restricted three of the compounds in 2013 and banned outdoor use … on precautionary grounds rather than proof of harm</em></td></tr></table></div><blockquote>匹配特征的三个坑：① 题 5 的 <em>earn more</em> 原文没直接说&quot;赚得更多&quot;，靠 <em>the real business</em> 与 <em>the product/by-product</em> 的对比推断；② 题 8 问的是&quot;哪个群体&quot;持有该看法，不是&quot;哪个生物&quot;；③ 题 9 的 <em>even though</em> 已经把 <em>rather than proof</em> 的让步关系摆好了。</blockquote><h3>单选 10–13</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>10</td><td><strong>B</strong></td><td>B 段 <em>Newspapers reached for the word mystery … The numbers told a more mixed story</em></td><td>作者的态度是&quot;标签大于实测损失&quot;，不是否定损失本身。</td></tr><tr><td>11</td><td><strong>C</strong></td><td>A 段 <em>for three weeks … 1.6 and 1.8 million hives … Nothing else in agriculture moves on that scale</em></td><td>三周内集中要 170 万箱蜂，正是&quot;时间与地点上的高度集中&quot;。</td></tr><tr><td>12</td><td><strong>B</strong></td><td>C 段 <em>these species depend on hedgerows, field margins and unsprayed strips</em> + E 段 <em>the resident species that do the early-season work</em></td><td>关键在于 <em>resident</em>（常驻）而非 <em>visitors</em>（外来蜂箱）。</td></tr><tr><td>13</td><td><strong>C</strong></td><td>E 段 <em>no single collapse to be reversed … a gradual narrowing … not one strong colony but many kinds of insects</em></td><td>作者反复强调&quot;不是单一原因、不是单一物种&quot;，落点是多样性。</td></tr></table></div><blockquote>单选常见失分：11 题容易被 A 的 <em>profitable</em> 吸引，但原文谈的是<strong>成本</strong>（trucking、price of a service），不是利润；13 题 B 项&quot;野蜂将取代蜜蜂&quot;是把 C 段的&quot;更有效&quot;推成了&quot;取代&quot;，属于过度推断。</blockquote><h2>核心词块 Vocabulary</h2><ul class=""><li><strong>pollination</strong> /ˌpɒləˈneɪʃn/ n. 授粉 — <em>Almonds depend on animal pollination for their harvest.</em></li><li><strong>hive</strong> /haɪv/ n. 蜂箱、蜂群 — <em>Nearly two million hives are trucked into the valley each February.</em></li><li><strong>orchard</strong> /ˈɔːtʃəd/ n. 果园 — <em>The orchard turns white for three weeks.</em></li><li><strong>colony</strong> /ˈkɒləni/ n. 群体、群落（此处指蜂群） — <em>A colony can lose its workers within weeks.</em></li><li><strong>forage</strong> /ˈfɒrɪdʒ/ v. 觅食；n. 饲料 — <em>Some species forage in cold, windy weather.</em></li><li><strong>fidelity</strong> /fɪˈdeləti/ n. 忠诚、专一（生物学中指&quot;访花恒定&quot;） — <em>Their advantage is timing and fidelity.</em></li><li><strong>hedgerow</strong> /ˈhedʒrəʊ/ n. 树篱 — <em>Hedgerow restoration is cheap compared with moving hives.</em></li><li><strong>margin</strong> /ˈmɑːdʒɪn/ n. 边缘、田边；利润 — <em>Field margins shelter the insects that pollinate early crops.</em></li><li><strong>monoculture</strong> /ˈmɒnəkʌltʃə/ n. 单一种植 — <em>Monoculture narrows the pollinator community.</em></li><li><strong>precautionary</strong> /prɪˈkɔːʃənəri/ adj. 预防性的 — <em>The ban rested on precautionary grounds.</em></li><li><strong>parasite</strong> /ˈpærəsaɪt/ n. 寄生虫 — <em>The mite is a blood-feeding parasite.</em></li><li><strong>consolidation</strong> /kənˌsɒlɪˈdeɪʃn/ n. 合并、集约化 — <em>Consolidation removes the land these species need.</em></li></ul><p><strong>文化补充</strong>：<em>colony collapse disorder</em>（CCD）在中文报道里常直接译作&quot;蜂群崩溃症&quot;，但学界至今没有一个公认的单一病因，且美国商业蜂群总数在 2006 年后并未持续下降——写作里若引用，最好写 <em>reported colony losses</em>，而不是 <em>the collapse of bee populations</em>，后者会被判为夸大。</p><h2>句型库 Sentence Patterns</h2><p>写作可迁移的 5 个结构（配中译，方便回译练习）：</p><ol><li><strong>It is therefore no surprise that the story travelled faster than the science.</strong></li></ol><p>因此，故事的传播速度超过科学并不令人意外。→ <code>It is therefore no surprise that …</code> 在给出现象之后引出&quot;可预期的后果&quot;，比 <em>so</em> 更书面。</p><ol><li><strong>The numbers told a more mixed story.</strong></li></ol><p>数据讲的是另一个更复杂的故事。→ 一句话把前面的媒体叙事顶回去，适合放在让步段开头。</p><ol><li><strong>What had changed was not the total but the terms of trade.</strong></li></ol><p>变的不是总量，而是交易的条件。→ <code>What had changed was not A but B</code>（主语从句 + 对比），用来纠正一个流行误解。</p><ol><li><strong>The results were consistent enough to be uncomfortable.</strong></li></ol><p>结果的一致性已经高到让人不安。→ <code>adj. + enough to be + adj.</code> 让证据自己说话，克制却有力。</p><ol><li><strong>The insurance against a bad year is not one strong colony but many kinds of insects.</strong></li></ol><p>抵御坏年景的保险不是一群强壮的蜂，而是许多种昆虫。→ <code>The insurance against X is not A but B</code>，结论段抬高立意的稳定句型。</p><h2>今日输出任务 Output</h2><ul class="tasks"><li class="task"><label><input type="checkbox"> <span><strong>听</strong>：盲听第 1 遍，记下听到的<strong>数字</strong>（1.6–1.8 million / three-quarters / 2006 / 2013 / 2018）；第 2 遍说清每个数字修饰的是&quot;蜂箱数、作物比例、年份还是禁令&quot;。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>读</strong>：精读 A–E，用一句话回答&quot;C 段为什么说野蜂比蜜蜂更有效&quot;；圈出所有 <em>but / rather than / instead</em>。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>跟读</strong>：慢速音频逐句 shadowing 3 遍，重点跟 D 段&quot;怀疑→证据不足→另一个更简单的元凶&quot;的三步转折。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>说</strong>：用 2 分钟回答 <em>Describe a place you have visited that was full of plants or flowers.</em>（Part 2），必须用上 <em>orchard / hedgerow / forage</em> 中的两个，录音回听。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>写</strong>：100 词主体段——<em>Some people think farmers should be paid for creating wildlife habitat. To what extent do you agree?</em> 至少用上句型 3 和句型 5。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>背</strong>：只背 5 个句型 + 6 个词块；整篇背诵迁移率极低，考场套用会被判 memorised。</span></label></li></ul><blockquote><strong>明天早上 10 分钟复习</strong>：重听慢速音频的 B、D 两段，口头复述&quot;为什么&#x27;蜂群崩溃&#x27;这个说法比数据走得更远&quot;。</blockquote><p><em>说明：本文为雅思风格教学改写文本，文中具体数字与年份仅为阅读训练设置，写作引用时请自行核实来源。</em></p></div>
+</div>
+<button class="toggle" title="展开答案、原文译文与默写框（快捷键 A）">显示答案 ✓</button>
+<script>
+const KEY='ielts30d:'+document.body.dataset.day;
+document.querySelectorAll('ul.tasks input').forEach((el,i)=>{
+  el.checked = localStorage.getItem(KEY+':'+i)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(KEY+':'+i, el.checked?'1':'0'));
+});
+const box=document.querySelector('.answers'), btn=document.querySelector('.toggle');
+function setAns(on){
+  box.classList.toggle('on',on);
+  document.body.classList.toggle('showzh',on);
+  btn.textContent=on?'隐藏答案':'显示答案 ✓';
+  btn.title=on?'收起答案、原文译文与默写框':'展开答案、原文译文与默写框（快捷键 A）';
+}
+btn.addEventListener('click',()=>setAns(!box.classList.contains('on')));
+const typing=el=>el.tagName==='INPUT'||el.tagName==='TEXTAREA';
+document.addEventListener('keydown',e=>{
+  if((e.key==='a'||e.key==='A')&&!typing(e.target)){setAns(!box.classList.contains('on'));}
+});
+
+/* ---- 每段抄写 / 默写框：自动保存 ---- */
+document.querySelectorAll('textarea[data-copy]').forEach(t=>{
+  const k='ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy;
+  try{t.value=localStorage.getItem(k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value);}catch(e){}});
+});
+document.querySelectorAll('.copy-clr').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const t=b.closest('.copy').querySelector('textarea');
+    t.value='';
+    try{localStorage.removeItem('ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy);}catch(e){}
+    t.focus();
+  });
+});
+
+/* ---- 第一遍做题倒计时（快捷键 T） ---- */
+(()=>{
+  const box=document.getElementById('tWrap'); if(!box) return;
+  const limit=(parseInt(box.dataset.limit,10)||1200)*1000;
+  const clock=document.getElementById('tClock'), go=document.getElementById('tGo'),
+        reset=document.getElementById('tReset'), hint=document.getElementById('tHint');
+  const KEY2='ielts30d:timer:'+document.body.dataset.day;
+  let endAt=0, left=limit, running=false, tid=null, beeped=false;
+
+  const fmt=ms=>{const s=Math.max(0,Math.round(ms/1000));
+    return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+
+  function paint(){
+    const ms = running ? endAt-Date.now() : left;
+    clock.textContent=fmt(ms);
+    box.classList.toggle('warn', ms<=300000 && ms>0);
+    box.classList.toggle('done', ms<=0);
+    if(ms<=0 && !beeped){beeped=true; if(running){clearInterval(tid);tid=null;running=false;left=0;
+      go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案';} beep();}
+  }
+  function beep(){
+    try{
+      const C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+      const ctx=new C();
+      [0,0.3,0.6].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value = i===2?1046:880;
+        o.connect(g); g.connect(ctx.destination);
+        const at=ctx.currentTime+t;
+        g.gain.setValueAtTime(0.0001,at);
+        g.gain.exponentialRampToValueAtTime(0.2,at+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001,at+0.26);
+        o.start(at); o.stop(at+0.28);
+      });
+      setTimeout(()=>{try{ctx.close();}catch(e){}},1600);
+    }catch(e){}
+  }
+  function save(){
+    try{localStorage.setItem(KEY2,JSON.stringify({left: running?endAt-Date.now():left, run:running, at:Date.now()}));}catch(e){}
+  }
+  function start(){
+    if(running || left<=0) return;
+    running=true; beeped=false; endAt=Date.now()+left;
+    go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+    clearInterval(tid); tid=setInterval(paint,250); paint(); save();
+  }
+  function pause(){
+    if(!running) return;
+    running=false; left=Math.max(0,endAt-Date.now());
+    clearInterval(tid); tid=null;
+    go.textContent = left>0 ? '继续' : '已结束';
+    hint.textContent = left>0 ? '已暂停 · 按 T 或点继续' : '时间到 · 停笔，对答案';
+    paint(); save();
+  }
+  function restore(){
+    try{
+      const raw=localStorage.getItem(KEY2); if(!raw) return;
+      const s=JSON.parse(raw);
+      if(s.run){
+        const ms=s.left-(Date.now()-s.at);
+        left=Math.max(0,ms);
+        if(left>0){ running=true; beeped=false; endAt=Date.now()+left;
+          go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+          tid=setInterval(paint,250); }
+        else { beeped=true; go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案'; }
+      }else if(typeof s.left==='number'){
+        left=s.left;
+        go.textContent = left<=0 ? '已结束' : (left<limit ? '继续' : '开始');
+        if(left<=0){ beeped=true; hint.textContent='时间到 · 停笔，对答案'; }
+      }
+      paint();
+    }catch(e){}
+  }
+  go.addEventListener('click',()=> running?pause():start());
+  reset.addEventListener('click',()=>{
+    clearInterval(tid); tid=null; running=false; beeped=false; left=limit;
+    go.textContent='开始'; hint.textContent='第一遍限时做题';
+    try{localStorage.removeItem(KEY2);}catch(e){}
+    paint();
+  });
+  document.addEventListener('keydown',e=>{
+    if((e.key==='t'||e.key==='T') && !typing(e.target) && !e.metaKey && !e.ctrlKey){
+      running?pause():start();
+    }
+  });
+  paint(); restore();
+})();
+</script>
+</body></html>
