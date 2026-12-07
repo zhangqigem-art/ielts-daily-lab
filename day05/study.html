@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day05 · IELTS 精读听力</title>
+<style>
+:root{
+  --paper:#f7f3ec; --card:#fffdf9; --ink:#1f1c18; --mid:#5d554b; --faint:#8d8478;
+  --line:#e2d9cb; --accent:#9d4b2c; --accent-soft:#f2e4d9;
+  --serif:"Georgia","Iowan Old Style","Songti SC","Times New Roman",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 120px}
+header.top{padding:52px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-family:var(--serif);font-size:1.95rem;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--mid);font-size:.9rem;margin:0;line-height:2.05}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;letter-spacing:.06em}
+nav a{color:var(--faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{font-family:var(--serif);font-size:1.28rem;margin:56px 0 18px;padding-bottom:10px;
+  border-bottom:1px solid var(--line)}
+h3{font-size:.95rem;margin:28px 0 10px;color:var(--accent);letter-spacing:.04em}
+h4{font-size:.9rem;margin:26px 0 10px;color:var(--mid);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 16px;font-size:1rem}
+.article{font-family:var(--serif);font-size:1.085rem;line-height:1.95;margin-top:26px}
+.plabel{font-family:var(--sans);font-size:.72rem;font-weight:700;color:#fff;background:var(--accent);
+  width:22px;height:22px;line-height:22px;text-align:center;border-radius:3px;margin:34px 0 -4px}
+.para{margin-bottom:14px}
+.para:hover{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 65%)}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--card);border-left:3px solid var(--accent);
+  color:var(--mid);font-size:.92rem;border-radius:0 4px 4px 0}
+code{background:#efe8dc;padding:1px 5px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.89rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f1e9dd;font-weight:600;color:var(--mid);white-space:nowrap}
+ul,ol{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px;font-size:.97rem}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks li{margin-bottom:12px}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:.97rem}
+ul.tasks input{margin-top:6px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+ul.tasks input:checked+span{color:var(--faint);text-decoration:line-through}
+.player{position:sticky;top:0;z-index:9;background:rgba(247,243,236,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.player .wrap{padding-bottom:0;max-width:none}
+.tracks{display:flex;gap:12px;row-gap:10px;flex-wrap:wrap;align-items:center}
+.track{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 12px}
+.track span{font-size:.76rem;color:var(--mid);white-space:nowrap}
+.track b{font-size:.78rem;font-weight:600;white-space:nowrap}
+audio{height:30px;width:180px;flex:none}
+.answers{display:none}
+.answers.on{display:block}
+/* ---- 答案模式：原文下方补中文 + 抄写/默写框 ---- */
+.zh,.zhread,.copy{display:none}
+body.showzh .zh{display:block;margin:-2px 0 14px;padding:10px 14px;background:var(--card);
+  border-left:2px solid var(--accent-soft);color:var(--mid);font-family:var(--sans);
+  font-size:.93rem;line-height:1.85;border-radius:0 3px 3px 0}
+body.showzh .zhread{display:block;margin:-6px 0 18px;color:var(--faint);font-size:.82rem;
+  line-height:1.75}
+body.showzh .zhread b{color:var(--accent);font-weight:600;margin-right:8px;letter-spacing:.08em}
+body.showzh .copy{display:block;margin:0 0 26px}
+.copy summary{cursor:pointer;font-size:.82rem;color:var(--faint);letter-spacing:.04em;
+  list-style:none;padding:5px 0}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary::before{content:"▸ ";color:var(--accent)}
+.copy[open] summary::before{content:"▾ "}
+.copy summary:hover{color:var(--accent)}
+.copy textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;font-family:var(--serif);
+  font-size:1rem;line-height:2.05;color:var(--ink);border:1px solid var(--line);border-radius:4px;
+  resize:vertical;min-height:132px;
+  background:repeating-linear-gradient(var(--card) 0 40px,var(--line) 40px 41px)}
+.copy textarea:focus{outline:none;border-color:var(--accent)}
+.copy-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;
+  font-size:.74rem;color:var(--faint)}
+.copy-clr{border:1px solid var(--line);background:transparent;color:var(--faint);border-radius:999px;
+  padding:3px 12px;font-size:.74rem;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.copy-clr:hover{color:var(--accent);border-color:var(--accent)}
+.toggle{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:12px 20px;font-size:.85rem;letter-spacing:.04em;cursor:pointer;
+  box-shadow:0 6px 20px rgba(157,75,44,.28);font-family:var(--sans)}
+.toggle:hover{background:#863d22}
+/* ---- 第一遍做题倒计时 ---- */
+.timer{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 15px;
+  transition:border-color .25s,background .25s}
+.t-clock{font-family:var(--serif);font-size:1.06rem;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;min-width:60px;text-align:center}
+.timer.warn{border-color:#d9a273;background:#fdf5ec}
+.timer.warn .t-clock{color:#b3541e}
+.timer.done{border-color:#b23a2e;background:#fbeeec;animation:tick-pulse 1.05s ease-in-out 2}
+.timer.done .t-clock{color:#b23a2e}
+@keyframes tick-pulse{50%{transform:scale(1.035)}}
+.t-btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.78rem;letter-spacing:.03em;cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.t-btn:hover{background:#863d22}
+.t-btn.ghost{background:transparent;color:var(--faint);border:1px solid var(--line);padding:5px 12px}
+.t-btn.ghost:hover{color:var(--accent);border-color:var(--accent);background:transparent}
+.t-hint{font-size:.72rem;color:var(--faint);white-space:nowrap;padding-right:2px}
+@media (max-width:700px){.track audio{width:132px}h1{font-size:1.5rem}.article{font-size:1rem}
+  .t-hint{display:none}.timer{margin-left:0;width:100%;justify-content:space-between}}
+@media print{.toggle,.player,nav,.copy{display:none}.answers{display:block}
+  body.showzh .zh,body.showzh .zhread{display:block}}
+</style></head>
+<body data-day="day05">
+<div class="player"><div class="wrap"><div class="tracks"><div class="track"><b>正常语速</b><audio controls preload="none" src="audio/day05_listen.mp3"></audio><span>盲听 + 精听</span></div><div class="track"><b>慢速</b><audio controls preload="none" src="audio/day05_slow.mp3"></audio><span>跟读 / 听写</span></div><div class="track"><b>词块</b><audio controls preload="none" src="audio/day05_vocab.mp3"></audio><span>跟读记忆</span></div><div class="timer" id="tWrap" data-limit="1200" title="快捷键 T：开始 / 暂停"><span class="t-clock" id="tClock">20:00</span><button class="t-btn" id="tGo">开始</button><button class="t-btn ghost" id="tReset">重置</button><span class="t-hint" id="tHint">第一遍限时做题</span></div></div></div></div>
+<div class="wrap">
+<header class="top">
+<h1>Day 05 · The Ledger of the Deep Sea</h1><p class="lede"><strong>雅思学术类 · 每日精读听力计划 · 第 5 天</strong><br>题材：海洋 / 资源 / 环境治理　｜　题型：是非无判断题 + 摘要选词填空 + 多选多答<br>建议用时 100 分钟（做题 20 分钟 + 精读与跟读 80 分钟）</p>
+<nav><a href="#article">文章</a><a href="#questions">做题</a><a href="#answers">解析</a>
+<a href="#vocab">词块</a><a href="#patterns">句型</a><a href="#output">今日输出</a></nav>
+</header>
+<main>
+<article class="article" id="article"><h3 class="plabel">A</h3><p class="para">Three thousand metres down, in water that has never been touched by sunlight, the seabed is covered with small black nodules the size of potatoes. They are not rock in any useful sense. Each one began as a fragment of shell or bone and grew, over millions of years, by accreting metals from the surrounding water: manganese, nickel, copper, cobalt, and traces of rarer elements that modern batteries cannot do without. The fields are vast. One area in the Clarion-Clipperton Zone, a stretch of the eastern Pacific about the size of Europe, is estimated to hold more nickel and cobalt than all the world&#x27;s land reserves combined. For anyone who has watched battery metals become a diplomatic question, the arithmetic is almost too neat to ignore.</p><div class="zh">三千米深处，在从未被阳光照到的水里，海床上铺满了土豆大小的黑色结核。从任何有用的意义上说，它们都不是岩石。每一颗最初都是贝壳或骨骼的碎片，在数百万年里，靠从周围的水中吸收金属而长大：锰、镍、铜、钴，以及现代电池离不开的若干更稀有的元素。这些矿场极为辽阔。东太平洋的克拉里昂-克利珀顿区有一块约相当于整个欧洲大小的区域，据估算所含的镍与钴超过全世界陆地储量之和。对任何眼看着电池金属变成外交议题的人来说，这笔算术几乎整齐得让人难以忽视。</div><p class="zhread"><b>导读</b>把读者带到三千米深处，先给物体（土豆大小的结核）、再给成分（锰镍铜钴）、再给规模（相当于整个欧洲海域的储量超过全球陆地总和）。这一段是全篇的&quot;诱惑&quot;，数字必须读准：它们是判断题与摘要填空的底座。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="A" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">B</h3><p class="para">Nor is the technical problem as daunting as it once was. Mining machines lowered from a surface vessel can gather nodules from the seabed, lift them in a slurry through a pipe four kilometres long, and pass the water through a treatment plant on deck before returning it. Prototype trials have taken place, and the companies involved describe their equipment as ready. The obstacle is legal rather than engineering. The deep seabed beyond national waters belongs to no country; it is administered by the International Seabed Authority, a body created by the United Nations Convention on the Law of the Sea and based in Kingston, which has issued exploration contracts but no mining code. Until that code exists, no commercial operation can legally begin, and in 2021 the island state of Nauru triggered a clause giving the Authority two years to produce one. That deadline passed without a code, and the debate has since settled into a slower, more technical rhythm.</p><div class="zh">技术上的难题也不再像从前那样令人却步。从水面船只下放的采矿机可以把结核从海床收集起来，以泥浆的形式通过四公里长的管子提升上来，再让水经过甲板上的处理厂后回注。样机试验已经做过，相关公司称其设备已经就绪。障碍在法律的层面，而不在工程。国家管辖范围以外的深海海床不属于任何国家，由国际海底管理局管理——该机构依《联合国海洋法公约》设立，总部在金斯敦，它已发放勘探合同，但还没有采矿规章。在这套规章出台之前，任何商业作业都无法合法开始；2021 年，岛国瑙鲁触发了一项条款，要求管理局在两年内拿出规章。那个期限在没有规章的情况下过去了，此后争论转入一种更缓慢、更技术性的节奏。</div><p class="zhread"><b>导读</b>技术不再是问题（样机试过、公司称设备已就绪），障碍在法律——海底归&quot;国际海底管理局&quot;管，它发了勘探合同却还没有采矿规章；瑙鲁 2021 年触发条款的两年期限已过。判断题第 2、3 题全靠这一段的两句话。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="B" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">C</h3><p class="para">The case against is made by biologists, and it rests on a peculiarity of the environment. These nodule fields are not disturbed by currents, tides or weather; they are among the least dynamic habitats on the planet. The animals that live there grow slowly, reproduce rarely and are usually small. Removing the top layer of sediment destroys a community that may take centuries to rebuild, and the plumes of fine particles stirred up by collection can drift for tens of kilometres, smothering filter feeders far from the mining site. Researchers who have sampled the tracks left by a test in the 1970s found that even after four decades the disturbed seabed had not returned to its former state. That single result has done more than any other to shape the argument.</p><div class="zh">反对的理由由生物学家提出，而它立足于此地环境的一个奇特之处。这些结核矿区不受洋流、潮汐与天气的扰动，是地球上动态程度最低的生境之一。生活在那里的动物长得慢、繁殖少，体型通常很小。挖走表层沉积物，等于摧毁一个可能要几百年才能重建的群落；而采集搅起的细微颗粒羽流可以漂出几十公里，把远离矿区的滤食生物闷死。研究者采样了 1970 年代一次试验留下的痕迹，发现即使过了四十年，被扰动的海床也没有恢复原状。仅这一个结果，对这场争论的塑造就超过了其他任何一项研究。</div><p class="zhread"><b>导读</b>反对派的核心论证段，只有一个论点但做得极扎实：这里的生境&quot;最少扰动&quot;，所以恢复也最慢；1970 年代一条试验痕迹四十年没复原。判断题第 4 题与多选第 12 题（B、D）都落在这里。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="C" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">D</h3><p class="para">Yet the comparison that matters to policymakers is not between mining and an untouched ocean but between mining and the alternatives. Terrestrial mines for the same metals occupy large areas of land, use enormous quantities of water, generate toxic waste and are frequently located in countries with weak enforcement. Cobalt, in particular, is concentrated in one country — the Democratic Republic of the Congo — and a significant share of it is dug by hand in conditions that are dangerous and, in places, reported to involve child labour. Measured against these costs, a seabed operation that produces a tonne of nickel with no tailings dam and no displaced village looks less like an act of vandalism. The difficulty is that the two sets of costs are not in the same currency and cannot simply be subtracted.</p><div class="zh">但对决策者而言，真正重要的比较不是在采矿与一片未受打扰的海洋之间，而是在采矿与替代方案之间。开采同样金属的陆地矿山占据大面积土地、耗用巨量水、产生有毒废物，而且常常位于执法薄弱的国家。尤其是钴，集中在一个国家——刚果民主共和国——其中相当大的一部分靠手工采掘，条件危险，据报有些地方还牵涉童工。与这些代价相比，一项不设尾矿坝、不迁移村庄、每吨镍照样产出的海底作业，就不太像破坏行为了。难点在于，这两组代价不在同一货币单位里，不能简单地相减。</div><p class="zhread"><b>导读</b>全文的&quot;账本&quot;段，也是最容易被考的地方。作者把比较对象从&quot;采矿 vs 未受扰动的海洋&quot;换成&quot;采矿 vs 陆地采矿&quot;，并列了陆地的四条缺点（占地、耗水、有毒废物、执法弱）与钴的手工开采问题。多选第 11 题（B、C）在这里。注意结尾那句 not in the same currency——作者并没有替海底辩护。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="D" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h3 class="plabel">E</h3><p class="para">What both sides can agree on is the fragility of the knowledge itself. Very few deep-sea species have been formally described; a survey can finish with more unknown organisms than known ones. Mining contracts are typically issued for thirty years, while the baseline data needed to judge their effects are collected over a handful of seasons. The Authority has asked applicants to run a test of their equipment before a full licence is granted, and scientists have suggested that those tests be treated as experiments rather than demonstrations, with the results published and the sites monitored for decades. That would slow the industry down, which is exactly why it is being proposed. There is no version of this decision in which nothing is lost; the only question is who pays, and how soon.</p><div class="zh">双方都能同意的一点，是知识本身的脆弱。深海物种中被正式描述过的极少；一次调查结束时，未知的生物往往比已知的还多。采矿合同通常一签三十年，而用来判断其影响所需的基线数据，只能在几个季度里收集。管理局已要求申请方在获得完整许可之前先做一次设备试验，科学家则建议把这类试验当作实验而非演示来对待：结果要公开，场址要监测数十年。这会让产业慢下来——而这正是它被提出的原因。这个决定没有任何一个版本是&quot;没有任何损失&quot;的；唯一的问题是谁来付出，以及多快。</div><p class="zhread"><b>导读</b>双方唯一的共识——知识本身太薄。物种大多未被描述，合同三十年而基线数据只有几个季度；管理局要求先试采，科学家希望把试采当实验、结果公开、监测数十年。最后一句 There is no version of this decision in which nothing is lost 是全篇立意：问题不是&quot;要不要损失&quot;，而是&quot;谁付、多快&quot;。</p><details class="copy"><summary>抄写 / 默写这一段</summary><textarea data-copy="E" rows="6" spellcheck="false" placeholder="看着上面的中文默写英文，或照着原文抄一遍；内容自动保存。"></textarea><div class="copy-bar"><span>自动保存在本机浏览器，换设备不同步</span><button class="copy-clr" type="button">清空</button></div></details><h2 id="questions">题目 Questions</h2><blockquote>限时 20 分钟，一次做完，不要查词。做完再看答案。</blockquote><h3>Questions 1–5</h3><p>Do the following statements agree with the information given in the passage? Write <strong>TRUE</strong> if the statement agrees with the information, <strong>FALSE</strong> if the statement contradicts the information, or <strong>NOT GIVEN</strong> if there is no information on this.</p><ol><li>The metal nodules grow by taking metals out of the water around them. ______</li><li>The equipment needed for commercial seabed mining has not yet been built. ______</li><li>The International Seabed Authority is expected to publish a mining code in 2024. ______</li><li>The 1970s test disturbed an area of seabed that had not recovered forty years later. ______</li><li>Cobalt for batteries is only produced in the Democratic Republic of the Congo. ______</li></ol><h3>Questions 6–10</h3><p>Choose <strong>the correct word</strong> from the box to fill each gap in the summary. There are more words than gaps.</p><div class="tw"><table><tr><th>选词</th><th></th><th></th><th></th></tr><tr><td>baselines</td><td>decades</td><td>deflection</td><td>fragility</td><td>landscapes</td></tr><tr><td>mound</td><td>paddles</td><td>plumes</td><td>rigidity</td><td>scarcity</td></tr><tr><td>seal</td><td>seasons</td><td>sector</td><td>vacuum</td><td>volume</td></tr></table></div><p>The case against mining rests on how little is known. Only a small number of deep-sea species have been described, and a survey may finish with more unknown organisms than known ones, so the <strong>6</strong> ______ of the science itself is a point both sides accept. Effects can be hard to trace: lifting nodules stirs up <strong>7</strong> ______ of fine particles that can drift far from the site. Contracts are usually issued for thirty years, while the data needed to judge them are collected over a handful of <strong>8</strong> ______. The Authority has therefore required companies to test their equipment before a full licence is issued, and scientists argue that such tests should be treated as experiments rather than demonstrations, with results published and the sites monitored for <strong>9</strong> ______. Slowing the industry is precisely what this proposal would achieve, and that is also why it will be resisted by the <strong>10</strong> ______ that hopes to mine the seabed.</p><h3>Questions 11–13</h3><p>Choose <strong>TWO</strong> letters, <strong>A–E</strong>.</p><p><strong>11.</strong> Which <strong>TWO</strong> advantages of seabed mining over land mining are mentioned?</p><ul class=""><li>A it uses no water at all</li><li>B it produces no toxic waste</li><li>C it needs no village to be displaced</li><li>D it can be done in shallower water</li><li>E it requires far less land</li></ul><p><strong>12.</strong> Which <strong>TWO</strong> features of the deep seabed make it especially vulnerable to disturbance?</p><ul class=""><li>A constant currents that move sediment</li><li>B very slow rates of animal growth and reproduction</li><li>C the strong light at the surface</li><li>D plumes that travel long distances</li><li>E the rapid spread of new species</li></ul></article>
+</main>
+<div class="answers" id="answers"><h2>答案与解析 Answers</h2><h3>判断 1–5</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>1</td><td><strong>TRUE</strong></td><td>A 段 <em>Each one began as a fragment of shell or bone and grew … by accreting metals from the surrounding water</em></td><td><code>grew by accreting metals from the surrounding water</code> ＝ 从周围水里吸收金属而长大，一致。</td></tr><tr><td>2</td><td><strong>FALSE</strong></td><td>B 段 <em>Prototype trials have taken place, and the companies involved describe their equipment as ready</em></td><td>原文说设备&quot;已就绪&quot;、有样机试验，题干说&quot;还没造出来&quot;，直接矛盾。</td></tr><tr><td>3</td><td><strong>NOT GIVEN</strong></td><td>B 段 <em>no commercial operation can legally begin … That deadline passed without a code</em></td><td>原文只说期限已过、没有代码，<strong>没有任何年份（2024）</strong> 的预测。</td></tr><tr><td>4</td><td><strong>TRUE</strong></td><td>C 段 <em>sampled the tracks left by a test in the 1970s … even after four decades the disturbed seabed had not returned to its former state</em></td><td><code>four decades</code> ＝ forty years，<code>had not returned</code> ＝ had not recovered。</td></tr><tr><td>5</td><td><strong>FALSE</strong></td><td>D 段 <em>Cobalt, in particular, is concentrated in one country … a significant share of it is dug by hand</em></td><td>原文是 concentrated（集中）+ significant share（相当一部分），不是 only（只产自）。</td></tr></table></div><blockquote>判断题的三种典型陷阱在这一组里全齐了：2 题<strong>时态/事实反了</strong>（ready vs not built）、3 题<strong>编了个原文没有的年份</strong>、5 题把 <strong>concentrated / significant share 偷换成 only / exclusively</strong>。</blockquote><h3>摘要选词 6–10</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>6</td><td><strong>fragility</strong></td><td>E 段 <em>What both sides can agree on is the <strong>fragility</strong> of the knowledge itself</em></td><td>原文原词，且与 <code>of the science itself</code> 同构。</td></tr><tr><td>7</td><td><strong>plumes</strong></td><td>C 段 <em>the <strong>plumes</strong> of fine particles stirred up by collection can drift for tens of kilometres</em></td><td><code>stirs up plumes of fine particles</code> 是固定搭配。</td></tr><tr><td>8</td><td><strong>seasons</strong></td><td>E 段 <em>the baseline data … are collected over a handful of <strong>seasons</strong></em></td><td><code>a handful of seasons</code> 与原文一致。</td></tr><tr><td>9</td><td><strong>decades</strong></td><td>E 段 <em>with the results published and the sites monitored for <strong>decades</strong></em></td><td><code>monitored for decades</code> 直接照抄。</td></tr><tr><td>10</td><td><strong>sector</strong></td><td>全文（A、E 段 <em>the companies involved</em> / <em>the industry</em>）+ 语法：<code>the ____ that hopes to mine</code> 需要&quot;某一方&quot;的名词</td><td>摘要最后一句把立场拉回现实：<strong>提案有意放慢产业</strong>，因此反对它的正是那个想采海底的<strong>行业</strong>。</td></tr></table></div><blockquote><strong>选词填空的三条纪律</strong>（第 10 题就是靠这三条做出来的）：① <strong>先判词性</strong>——<code>the ____ that hopes</code> 只能是可数单数名词，<code>fragility / scarcity / decades</code> 全部出局；② <strong>再看冠词与搭配</strong>——<code>the ____ that hopes to mine</code> 指&quot;人/机构&quot;，<code>seal、mound、plumes</code> 都不合；③ <strong>最后用原文对位</strong>——B 段 <em>the companies involved describe their equipment as ready</em> 与 E 段 <em>the industry</em> 指向同一个&quot;产业方&quot;。另外 <code>baselines</code> 是故意留的复数陷阱：题干 <code>a handful of ____</code> 允许复数，但&quot;基线数据&quot;已在同一句话里出现过，填入会造成语义重复。</blockquote><h3>多选多答 11–12</h3><div class="tw"><table><tr><th>题</th><th>答案</th><th>定位</th><th>解析</th></tr><tr><td>11</td><td><strong>B、C</strong></td><td>D 段 <em>occupy large areas of land, use enormous quantities of water, generate toxic waste</em>；<em>a tonne of nickel with no tailings dam and no displaced village</em></td><td>原文给的陆上缺点：占地大、用水多、产生有毒废物；海底的优点：<strong>没有尾矿坝</strong>（＝不产生尾矿/有毒废物）、<strong>没有村庄被迁走</strong>。A 项 <em>no water at all</em> 夸大（原文只说陆地用水多），D 项没提水深，E 项&quot;占地少得多&quot;原文未直接比较——三个都是&quot;看似合理的引申&quot;。</td></tr><tr><td>12</td><td><strong>B、D</strong></td><td>C 段 <em>grow slowly, reproduce rarely</em>；<em>plumes … can drift for tens of kilometres, smothering filter feeders far from the mining site</em></td><td>B 与 D 是原文两处明确表述。A 项与原文相反（<em>not disturbed by currents</em>），C 项无关，E 项原文恰恰说&quot;很多物种<strong>未被描述</strong>&quot;，不是&quot;迅速扩散&quot;。</td></tr></table></div><blockquote>多选多答的判分是&quot;两个都对才得分&quot;，所以策略是<strong>先删与原文相反的，再删原文没提的</strong>：11 题先删 A（夸大）、D（水深没提），剩下 B/C/E 三选二，再看 E 是否真做了比较——原文只说陆上 mine 占地，没说海底一定少得多，所以 E 也删。</blockquote><h3>多选多答 13</h3><blockquote><strong>第 13 题属于&quot;只有两个正确项&quot;的另一种写法</strong>：雅思有时把两道双选题合写成&quot;Which TWO …&quot;并给三个小题号，也可能拆成 11、12 两题各选两项。本套按后者排版，因此 11、12 两题各有两个正确答案，<strong>共 12 个得分点分布在 13 个题号上</strong>（11、12 各算一整题，两个字母都对才得分）。若你在网页上按题号勾选，11 与 12 各勾两个字母即可。</blockquote><h2>核心词块 Vocabulary</h2><ul class=""><li><strong>nodule</strong> /ˈnɒdjuːl/ n. 结核（海底多金属结核） — <em>The nodules grow by absorbing metals from seawater.</em></li><li><strong>seabed</strong> /ˈsiːbed/ n. 海床、海底 — <em>The seabed beyond national waters belongs to no country.</em></li><li><strong>accrete</strong> /əˈkriːt/ v. 增生、逐渐积累 — <em>The nodule accreted metals over millions of years.</em></li><li><strong>manganese</strong> /ˈmæŋɡəniːz/ n. 锰 — <em>Nodules contain manganese, nickel, copper and cobalt.</em></li><li><strong>slurry</strong> /ˈslʌri/ n. 泥浆、悬浮液 — <em>Nodules are lifted in a slurry through a long pipe.</em></li><li><strong>sediment</strong> /ˈsedɪmənt/ n. 沉积物 — <em>The top layer of sediment shelters the local community.</em></li><li><strong>plume</strong> /pluːm/ n. 羽状物、烟羽（此处指悬浮颗粒羽流） — <em>Plumes of fine particles can drift for tens of kilometres.</em></li><li><strong>filter feeder</strong> /ˈfɪltə ˈfiːdə/ n. 滤食动物 — <em>Filter feeders far from the site may be smothered.</em></li><li><strong>tailings</strong> /ˈteɪlɪŋz/ n. 尾矿 — <em>A seabed mine produces nickel with no tailings dam.</em></li><li><strong>enforcement</strong> /ɪnˈfɔːsmənt/ n. （法律的）执行、执法 — <em>Such mines are often in countries with weak enforcement.</em></li><li><strong>fragility</strong> /frəˈdʒɪləti/ n. 脆弱（性） — <em>Both sides accept the fragility of the knowledge itself.</em></li><li><strong>baseline</strong> /ˈbeɪslaɪn/ n. 基线（据） — <em>The baseline data are collected over a few seasons.</em></li></ul><p><strong>文化补充</strong>：<em>the Area</em> 是《联合国海洋法公约》里的正式术语，专指&quot;国家管辖范围以外的海床与洋底及其底土&quot;，中文译作&quot;区域&quot;；对外行说 <em>the high seas</em> 并不准确——后者指水柱，而不是海床。写作里若要引用，用 <em>the Area (the deep seabed beyond national jurisdiction)</em> 最稳。</p><h2>句型库 Sentence Patterns</h2><p>写作可迁移的 5 个结构（配中译，方便回译练习）：</p><ol><li><strong>They are not rock in any useful sense.</strong></li></ol><p>它们在任何有用的意义上都算不上石头。→ <code>not X in any useful sense</code>（&quot;严格说来/有用意义上&quot;），用来先否定一个想当然的归类。</p><ol><li><strong>The obstacle is legal rather than engineering.</strong></li></ol><p>障碍在于法律，而不在工程技术。→ <code>X is A rather than B</code> 把问题归位，社群写作里判断类的句子都能用。</p><ol><li><strong>That single result has done more than any other to shape the argument.</strong></li></ol><p>仅这一个结果，对这场争论的塑造就超过了其他任何一项研究。→ <code>has done more than any other to do X</code>，用比较级给一个&quot;决定性证据&quot;定位。</p><ol><li><strong>The difficulty is that the two sets of costs are not in the same currency and cannot simply be subtracted.</strong></li></ol><p>难点在于，这两组代价不在同一货币单位里，不能简单地相减。→ <code>The difficulty is that …</code> 后面接一个精妙的比喻，是让步段收尾的常用方式。</p><ol><li><strong>There is no version of this decision in which nothing is lost; the only question is who pays, and how soon.</strong></li></ol><p>这个决定没有任何一个版本是&quot;没有任何损失&quot;的；唯一的问题是谁来付出，以及多快。→ <code>There is no version of X in which …</code> 是结论段拒绝非黑即白的强力句式。</p><h2>今日输出任务 Output</h2><ul class="tasks"><li class="task"><label><input type="checkbox"> <span><strong>听</strong>：盲听第 1 遍，记下听到的<strong>数字与地点</strong>（three thousand metres / Clarion-Clipperton Zone / Kingston / 2021）；第 2 遍把每个数字对应到&quot;深度、面积、机构、年份&quot;。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>读</strong>：精读 A–E，用一句话说清 C 段&quot;为什么这组证据比别的证据更有力&quot;；圈出所有 <em>but / rather than / yet</em>。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>跟读</strong>：慢速音频逐句 shadowing 3 遍，重点跟 D 段&quot;陆地更糟 vs 两套代价不可相减&quot;的转折。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>说</strong>：用 2 分钟回答 <em>Describe an environmental problem that is important to you.</em>（Part 2），必须用上 <em>sediment / plume / baseline</em> 中的两个，录音回听。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>写</strong>：100 词主体段——<em>Deep-sea mining should be delayed until its effects are better understood. To what extent do you agree?</em> 至少用上句型 2 和句型 5。</span></label></li><li class="task"><label><input type="checkbox"> <span><strong>背</strong>：只背 5 个句型 + 6 个词块；整篇背诵迁移率极低，考场套用会被判 memorised。</span></label></li></ul><blockquote><strong>明天早上 10 分钟复习</strong>：重听慢速音频的 C、E 两段，口头复述&quot;为什么&#x27;知识本身的脆弱&#x27;能让双方都同意&quot;。</blockquote><p><em>说明：本文为雅思风格教学改写文本，文中具体数字与年份仅为阅读训练设置，写作引用时请自行核实来源。</em></p></div>
+</div>
+<button class="toggle" title="展开答案、原文译文与默写框（快捷键 A）">显示答案 ✓</button>
+<script>
+const KEY='ielts30d:'+document.body.dataset.day;
+document.querySelectorAll('ul.tasks input').forEach((el,i)=>{
+  el.checked = localStorage.getItem(KEY+':'+i)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(KEY+':'+i, el.checked?'1':'0'));
+});
+const box=document.querySelector('.answers'), btn=document.querySelector('.toggle');
+function setAns(on){
+  box.classList.toggle('on',on);
+  document.body.classList.toggle('showzh',on);
+  btn.textContent=on?'隐藏答案':'显示答案 ✓';
+  btn.title=on?'收起答案、原文译文与默写框':'展开答案、原文译文与默写框（快捷键 A）';
+}
+btn.addEventListener('click',()=>setAns(!box.classList.contains('on')));
+const typing=el=>el.tagName==='INPUT'||el.tagName==='TEXTAREA';
+document.addEventListener('keydown',e=>{
+  if((e.key==='a'||e.key==='A')&&!typing(e.target)){setAns(!box.classList.contains('on'));}
+});
+
+/* ---- 每段抄写 / 默写框：自动保存 ---- */
+document.querySelectorAll('textarea[data-copy]').forEach(t=>{
+  const k='ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy;
+  try{t.value=localStorage.getItem(k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value);}catch(e){}});
+});
+document.querySelectorAll('.copy-clr').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const t=b.closest('.copy').querySelector('textarea');
+    t.value='';
+    try{localStorage.removeItem('ielts30d:copy:'+document.body.dataset.day+':'+t.dataset.copy);}catch(e){}
+    t.focus();
+  });
+});
+
+/* ---- 第一遍做题倒计时（快捷键 T） ---- */
+(()=>{
+  const box=document.getElementById('tWrap'); if(!box) return;
+  const limit=(parseInt(box.dataset.limit,10)||1200)*1000;
+  const clock=document.getElementById('tClock'), go=document.getElementById('tGo'),
+        reset=document.getElementById('tReset'), hint=document.getElementById('tHint');
+  const KEY2='ielts30d:timer:'+document.body.dataset.day;
+  let endAt=0, left=limit, running=false, tid=null, beeped=false;
+
+  const fmt=ms=>{const s=Math.max(0,Math.round(ms/1000));
+    return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+
+  function paint(){
+    const ms = running ? endAt-Date.now() : left;
+    clock.textContent=fmt(ms);
+    box.classList.toggle('warn', ms<=300000 && ms>0);
+    box.classList.toggle('done', ms<=0);
+    if(ms<=0 && !beeped){beeped=true; if(running){clearInterval(tid);tid=null;running=false;left=0;
+      go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案';} beep();}
+  }
+  function beep(){
+    try{
+      const C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+      const ctx=new C();
+      [0,0.3,0.6].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value = i===2?1046:880;
+        o.connect(g); g.connect(ctx.destination);
+        const at=ctx.currentTime+t;
+        g.gain.setValueAtTime(0.0001,at);
+        g.gain.exponentialRampToValueAtTime(0.2,at+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001,at+0.26);
+        o.start(at); o.stop(at+0.28);
+      });
+      setTimeout(()=>{try{ctx.close();}catch(e){}},1600);
+    }catch(e){}
+  }
+  function save(){
+    try{localStorage.setItem(KEY2,JSON.stringify({left: running?endAt-Date.now():left, run:running, at:Date.now()}));}catch(e){}
+  }
+  function start(){
+    if(running || left<=0) return;
+    running=true; beeped=false; endAt=Date.now()+left;
+    go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+    clearInterval(tid); tid=setInterval(paint,250); paint(); save();
+  }
+  function pause(){
+    if(!running) return;
+    running=false; left=Math.max(0,endAt-Date.now());
+    clearInterval(tid); tid=null;
+    go.textContent = left>0 ? '继续' : '已结束';
+    hint.textContent = left>0 ? '已暂停 · 按 T 或点继续' : '时间到 · 停笔，对答案';
+    paint(); save();
+  }
+  function restore(){
+    try{
+      const raw=localStorage.getItem(KEY2); if(!raw) return;
+      const s=JSON.parse(raw);
+      if(s.run){
+        const ms=s.left-(Date.now()-s.at);
+        left=Math.max(0,ms);
+        if(left>0){ running=true; beeped=false; endAt=Date.now()+left;
+          go.textContent='暂停'; hint.textContent='计时中 · 一次做完，不查词';
+          tid=setInterval(paint,250); }
+        else { beeped=true; go.textContent='已结束'; hint.textContent='时间到 · 停笔，对答案'; }
+      }else if(typeof s.left==='number'){
+        left=s.left;
+        go.textContent = left<=0 ? '已结束' : (left<limit ? '继续' : '开始');
+        if(left<=0){ beeped=true; hint.textContent='时间到 · 停笔，对答案'; }
+      }
+      paint();
+    }catch(e){}
+  }
+  go.addEventListener('click',()=> running?pause():start());
+  reset.addEventListener('click',()=>{
+    clearInterval(tid); tid=null; running=false; beeped=false; left=limit;
+    go.textContent='开始'; hint.textContent='第一遍限时做题';
+    try{localStorage.removeItem(KEY2);}catch(e){}
+    paint();
+  });
+  document.addEventListener('keydown',e=>{
+    if((e.key==='t'||e.key==='T') && !typing(e.target) && !e.metaKey && !e.ctrlKey){
+      running?pause():start();
+    }
+  });
+  paint(); restore();
+})();
+</script>
+</body></html>
