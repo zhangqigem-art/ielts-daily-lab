@@ -49,6 +49,7 @@ $p = "D:\笔记\IELTS\ielts-daily-lab"
 $env:PYTHONPATH = "$p\tools\pylib"
 
 python "$p\tools\make_audio.py" "$p\day03\lesson.md" --outdir "$p\day03\audio"
+python "$p\tools\make_dict.py"  "$p\day03\lesson.md" --out "$p\day03\dict.json"   # 离线词典（可选，但划词查词要靠它）
 python "$p\tools\build_page.py" "$p\day03\lesson.md"
 python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 ```
@@ -143,6 +144,7 @@ ielts-daily-lab/
 ├─ day01/
 │  ├─ lesson.md               文章 + 题目 + 答案 + 词块 + 句型（唯一内容源）
 │  ├─ translation.md          中文标题 + 逐段译文 + 每段导读
+│  ├─ dict.json               离线词典（当天正文全部单词，内嵌进 study.html）
 │  ├─ study.html              学习页（离线可用）
 │  ├─ lesson_bilingual.pdf    5 页英汉对照（交付物）
 │  ├─ lesson_bilingual.docx   同上，可编辑
@@ -154,17 +156,19 @@ ielts-daily-lab/
 ├─ day02/  day03/             同上
 └─ tools/
    ├─ make_audio.py           lesson.md → 三轨 MP3
+   ├─ make_dict.py            lesson.md → dict.json（离线词典）
    ├─ build_page.py           lesson.md (+ translation.md) → study.html
    ├─ make_pdf.py             lesson.md + translation.md → docx + PDF
    └─ pylib/                  vendored edge-tts / aiohttp
 ```
 
-## 六、三个脚本
+## 六、四个脚本
 
 | 脚本 | 输入 | 输出 | 关键点 |
 |---|---|---|---|
 | `make_audio.py` | `lesson.md` | 三个 MP3 | 只朗读 `<!-- article-start/end -->` 与 `<!-- vocab-start/end -->` 之间的内容；`listen` 语速 −4%、`slow` −18%、词块 −10%；段间静默 0.7 s（慢速 1.0 s）；词块轨为「词 +0.9 s 空档 + 例句 +2.4 s 空档」，方便跟读 |
-| `build_page.py` | `lesson.md`、`translation.md` | `study.html` | 单文件（CSS/JS 内联）、无外部请求；分钟数从「限时 20 分钟」这行解析 |
+| `make_dict.py` | `lesson.md` | `dict.json` | 用有道 `jsonapi` 逐词查（中文释义 + 音标 + 柯林斯英文释义 + 双语例句），被 `build_page.py` 内嵌进页面；增量写入、已有词自动跳过；**须走系统代理**（脚本自己从注册表读端口） |
+| `build_page.py` | `lesson.md`、`translation.md`、`dict.json` | `study.html` | 单文件（CSS/JS 内联）、运行时不发任何网络请求；分钟数从「限时 20 分钟」这行解析 |
 | `make_pdf.py` | `lesson.md`、`translation.md` | `.docx` + `.pdf` | python-docx 排版 + Word COM 导出；译文只从 `translation.md` 取，英文只从 `lesson.md` 取，两边永不串版 |
 
 ## 七、`study.html` 的交互
@@ -173,6 +177,10 @@ ielts-daily-lab/
 - **倒计时**（右上，快捷键 `T`）：点「开始」计时，「暂停 / 继续」来回切，「重置」回 20:00；剩 5 分钟转琥珀色，归零变红并响三声提示；中途刷新接着走（存 localStorage，每天独立）。
 - **答案模式**（右下角按钮，快捷键 `A`）：展开答案、定位句、同义替换表，同时在**原文每段下面**补上 ①中文译文 ②该段导读 ③「抄写 / 默写这一段」折叠框。
 - **抄写框**：打字内容自动存本地（每天每段独立），「清空」只清当段；在输入框里打字时 `A` / `T` 不会误触。
+- **划词查词**：在正文里划选（或双击）任意单词，选区旁弹出小卡：音标、中文释义、一条例句。点「✓ 记住它」或按 `Enter`，这个词在全文所有位置被高亮标黄，并收进右侧生词本。
+- **生词本**（右侧抽屉，快捷键 `D`）：每个词一张卡，有音标、原形（如 `understood → understand`）、全部释义、柯林斯英文释义、例句、**它在你今天这篇文章里的原句**（带高亮）。卡片上有「定位原文」（跳到文中并闪一下）和「移除」。
+- **导出**：面板底部「导出今日生词 (CSV)」，可在 Excel / Anki 里继续用。
+- **离线**：词典数据在 `dict.json`，由 `make_dict.py` 预先生成并内嵌进 `study.html`，页面本身不发任何请求——断网、换电脑、直接发给别人都能查。
 - **打印**（Ctrl+P）：自动展开中文、隐藏播放器与抄写框。
 
 ## 八、PDF 版式（5 页 A4）
