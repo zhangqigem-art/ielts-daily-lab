@@ -22,13 +22,63 @@ import sys
 
 # This machine resolves the TTS endpoint to IPv6 first, but has no IPv6 route,
 # and aiohttp does not fall back the way socket.create_connection does.
+# 2026-12-08：系统 DNS 偶尔整体失效，所以再用 1.1.1.1 / 8.8.8.8 兜底一次。
+import socket
+import struct
+
 _orig_getaddrinfo = socket.getaddrinfo
 
 
+def _dns_via(server: str, host: str, timeout: float = 4.0) -> list:
+    """极简 DNS A 记录查询（走 UDP，不依赖被劫持的系统解析器）。"""
+    q = b"".join(bytes([len(p)]) + p.encode() for p in host.split(".")) + b"\x00"
+    pkt = bytes([0x12, 0x34, 0x01, 0x00, 0x00, 0x01, 0, 0, 0, 0, 0, 0]) + q + b"\x00\x01\x00\x01"
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    s.settimeout(timeout)
+    try:
+        s.sendto(pkt, (server, 53))
+        data, _ = s.recvfrom(2048)
+    finally:
+        s.close()
+    # 跳过问题段
+    i = 12
+    while data[i] != 0:
+        i += data[i] + 1
+    i += 5
+    # 解析回答段里的 A 记录（type 1）
+    ips = []
+    ancount = struct.unpack("!H", data[6:8])[0]
+    for _ in range(ancount):
+        if data[i] & 0xC0 == 0xC0:
+            i += 2
+        else:
+            while data[i] != 0:
+                i += data[i] + 1
+            i += 1
+        rtype, _rclass, _ttl, rdlen = struct.unpack("!HHIH", data[i:i + 10])
+        i += 10
+        if rtype == 1 and rdlen == 4:
+            ips.append(".".join(str(b) for b in data[i:i + 4]))
+        i += rdlen
+    return ips
+
+
 def _ipv4_first(host, port, family=0, type=0, proto=0, flags=0):
-    res = _orig_getaddrinfo(host, port, family, type, proto, flags)
+    try:
+        res = _orig_getaddrinfo(host, port, family, type, proto, flags)
+    except socket.gaierror:
+        res = []
     v4 = [r for r in res if r[0] == socket.AF_INET]
-    return v4 or res
+    if v4:
+        return v4
+    for server in ("1.1.1.1", "8.8.8.8"):
+        try:
+            ips = _dns_via(server, host)
+        except OSError:
+            continue
+        if ips:
+            return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", (ip, port)) for ip in ips]
+    return res
 
 
 socket.getaddrinfo = _ipv4_first
