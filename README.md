@@ -70,7 +70,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 04 | 蜜蜂消失与授粉经济 | 段落标题匹配 / 匹配特征 / 单选 | ✅ |
 | 05 | 深海采矿的账本 | Y-N-NG / 摘要填空（选词）/ 多选多答 | ✅ |
 | 06 | 语言消亡与复兴（如威尔士语） | 段落信息匹配 / 句子结尾匹配 / T-F-NG | ✅ |
-| 07 | 塑料回收的真相 | 段落标题匹配 / 流程图填空 / 单选 | |
+| 07 | 塑料回收的真相 | 段落标题匹配 / 流程图填空 / 单选 | ✅ |
 | 08 | 远程办公与生产力 | T-F-NG / 摘要填空 / 匹配特征 | |
 | 09 | 抗生素耐药性 | Y-N-NG / 表格填空 / 单选 | |
 | 10 | 古 DNA 与人类迁徙 | 段落信息匹配 / 摘要填空 / 多选多答 | |
@@ -107,6 +107,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 04 | Who Pollinates the Almond Bloom | 659 | 4:15 | 4:59 | 1:28 | 5 页 |
 | 05 | The Ledger of the Deep Sea | 687 | 4:12 | 4:56 | 1:27 | 6 页 |
 | 06 | When a Language Goes Quiet | 679 | 4:13 | 4:56 | 1:44 | 6 页 |
+| 07 | What Actually Happens to Your Recycling | 634 | 3:50 | 4:30 | 1:42 | 6 页 |
 
 ### 30 天之后怎么接着排
 
