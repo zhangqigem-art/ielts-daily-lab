@@ -71,7 +71,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 05 | 深海采矿的账本 | Y-N-NG / 摘要填空（选词）/ 多选多答 | ✅ |
 | 06 | 语言消亡与复兴（如威尔士语） | 段落信息匹配 / 句子结尾匹配 / T-F-NG | ✅ |
 | 07 | 塑料回收的真相 | 段落标题匹配 / 流程图填空 / 单选 | ✅ |
-| 08 | 远程办公与生产力 | T-F-NG / 摘要填空 / 匹配特征 | |
+| 08 | 远程办公与生产力 | T-F-NG / 摘要填空 / 匹配特征 | ✅ |
 | 09 | 抗生素耐药性 | Y-N-NG / 表格填空 / 单选 | |
 | 10 | 古 DNA 与人类迁徙 | 段落信息匹配 / 摘要填空 / 多选多答 | |
 | 11 | 一杯咖啡的产业链 | 段落标题匹配 / 句子填空 / 匹配特征 | |
@@ -108,6 +108,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 05 | The Ledger of the Deep Sea | 687 | 4:12 | 4:56 | 1:27 | 6 页 |
 | 06 | When a Language Goes Quiet | 679 | 4:13 | 4:56 | 1:44 | 6 页 |
 | 07 | What Actually Happens to Your Recycling | 634 | 3:50 | 4:30 | 1:42 | 6 页 |
+| 08 | Why Working from Home Was Not the Easy Option | 638 | 3:48 | 4:27 | 1:32 | 6 页 |
 
 ### 30 天之后怎么接着排
 
