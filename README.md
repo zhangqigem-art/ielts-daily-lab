@@ -11,7 +11,7 @@ lesson.md ─┬─► make_audio.py ─► audio/*.mp3        三轨：正常�
 translation.md ─────────────┘                    只写中文，英文从 lesson.md 取
 ```
 
-> **当前进度**：Day 01–03 已交付（每天 5 页 PDF、三轨音频、学习页齐备）。Day 04–30 按第三节课程表逐日生成。
+> **当前进度**：Day 01–09 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 10–30 按第三节课程表逐日生成。
 
 ---
 
@@ -72,7 +72,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 06 | 语言消亡与复兴（如威尔士语） | 段落信息匹配 / 句子结尾匹配 / T-F-NG | ✅ |
 | 07 | 塑料回收的真相 | 段落标题匹配 / 流程图填空 / 单选 | ✅ |
 | 08 | 远程办公与生产力 | T-F-NG / 摘要填空 / 匹配特征 | ✅ |
-| 09 | 抗生素耐药性 | Y-N-NG / 表格填空 / 单选 | |
+| 09 | 抗生素耐药性 | Y-N-NG / 表格填空 / 单选 | ✅ |
 | 10 | 古 DNA 与人类迁徙 | 段落信息匹配 / 摘要填空 / 多选多答 | |
 | 11 | 一杯咖啡的产业链 | 段落标题匹配 / 句子填空 / 匹配特征 | |
 | 12 | 共享单车为何退场 | T-F-NG / 流程图填空 / 单选 | |
@@ -109,6 +109,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 06 | When a Language Goes Quiet | 679 | 4:13 | 4:56 | 1:44 | 6 页 |
 | 07 | What Actually Happens to Your Recycling | 634 | 3:50 | 4:30 | 1:42 | 6 页 |
 | 08 | Why Working from Home Was Not the Easy Option | 638 | 3:48 | 4:27 | 1:32 | 6 页 |
+| 09 | Why the Drugs Stopped Working | 678 | 4:07 | 4:50 | 1:30 | 6 页 |
 
 ### 30 天之后怎么接着排
 
