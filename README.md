@@ -11,7 +11,7 @@ lesson.md ─┬─► make_audio.py ─► audio/*.mp3        三轨：正常�
 translation.md ─────────────┘                    只写中文，英文从 lesson.md 取
 ```
 
-> **当前进度**：Day 01–15 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 16–30 按第三节课程表逐日生成。
+> **当前进度**：Day 01–16 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 17–30 按第三节课程表逐日生成。
 
 ---
 
@@ -79,7 +79,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 13 | 森林碳汇能不能算清 | Y-N-NG / 摘要填空（选词）/ 段落信息匹配 | ✅ |
 | 14 | 注意力经济 | 段落标题匹配 / T-F-NG / 句子结尾匹配 | ✅ |
 | 15 | 模块化建筑 | 表格填空 / 匹配特征 / 摘要填空 | ✅ |
-| 16 | 冷链物流与疫苗 | 流程图填空 / T-F-NG / 单选 | |
+| 16 | 冷链物流与疫苗 | 流程图填空 / T-F-NG / 单选 | ✅ |
 | 17 | 噪音污染与健康 | 段落信息匹配 / Y-N-NG / 摘要填空 | |
 | 18 | 潮汐能 | 段落标题匹配 / 句子填空 / 多选多答 | |
 | 19 | 博物馆的数字化 | T-F-NG / 匹配特征 / 单选 | |
@@ -116,6 +116,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 13 | Can a Forest's Carbon Be Counted? | 658 | 3:52 | 4:32 | 1:27 | 6 页 |
 | 14 | Who Is Selling Your Attention? | 632 | 3:48 | 4:28 | 1:28 | 5 页 |
 | 15 | The Building That Came in a Box | 636 | 3:56 | 4:37 | 1:27 | 5 页 |
+| 16 | The Unbroken Cold Chain | 680 | 3:59 | 4:41 | 1:25 | 5 页 |
 
 ### 30 天之后怎么接着排
 
