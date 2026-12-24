@@ -11,7 +11,7 @@ lesson.md ─┬─► make_audio.py ─► audio/*.mp3        三轨：正常�
 translation.md ─────────────┘                    只写中文，英文从 lesson.md 取
 ```
 
-> **当前进度**：Day 01–18 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 19–30 按第三节课程表逐日生成。
+> **当前进度**：Day 01–20 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 21–30 按第三节课程表逐日生成。
 
 ---
 
@@ -45,7 +45,7 @@ translation.md ─────────────┘                    只
 ### 三条命令（改动任意一天的内容后重跑）
 
 ```powershell
-$p = "D:\笔记\IELTS\ielts-daily-lab"
+$p = "D:\笔记\02_学习与课程\IELTS\ielts-daily-lab"
 $env:PYTHONPATH = "$p\tools\pylib"
 
 python "$p\tools\make_audio.py" "$p\day03\lesson.md" --outdir "$p\day03\audio"
@@ -82,8 +82,8 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 16 | 冷链物流与疫苗 | 流程图填空 / T-F-NG / 单选 | ✅ |
 | 17 | 噪音污染与健康 | 段落信息匹配 / Y-N-NG / 摘要填空 | ✅ |
 | 18 | 潮汐能 | 段落标题匹配 / 句子填空 / 多选多答 | ✅ |
-| 19 | 博物馆的数字化 | T-F-NG / 匹配特征 / 单选 | |
-| 20 | 肠道微生物组 | 摘要填空 / 表格填空 / Y-N-NG | |
+| 19 | 博物馆的数字化 | T-F-NG / 匹配特征 / 单选 | ✅ |
+| 20 | 肠道微生物组 | 摘要填空 / 表格填空 / Y-N-NG | ✅ |
 | 21 | 城市农业 | 段落标题匹配 / 段落信息匹配 / 句子结尾匹配 | |
 | 22 | 自动驾驶的电车难题 | Y-N-NG / 摘要填空 / 多选多答 | |
 | 23 | 水危机与滴灌技术 | 流程图填空 / T-F-NG / 单选 | |
@@ -119,6 +119,8 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 16 | The Unbroken Cold Chain | 680 | 3:59 | 4:41 | 1:25 | 5 页 |
 | 17 | The Noise We Stop Hearing | 665 | 4:05 | 4:47 | 1:27 | 5 页 |
 | 18 | The Tide on a Timetable | 660 | 4:00 | 4:42 | 1:24 | 5 页 |
+| 19 | The Museum Without Walls | 637 | 4:01 | 4:43 | 1:27 | 5 页 |
+| 20 | The Garden Inside | 631 | 4:17 | 5:02 | 1:29 | 5 页 |
 
 ### 30 天之后怎么接着排
 
@@ -256,7 +258,7 @@ ielts-daily-lab/
 远程：`https://github.com/zhangqigem-art/ielts-daily-lab`（分支 `main`）。仓库最初叫 `-`（一个减号，不可搜索），2026-12-03 改了名；GitHub 会保留旧地址重定向，但本地仍要执行一次 set-url：
 
 ```powershell
-cd D:\笔记\IELTS\ielts-daily-lab
+cd D:\笔记\02_学习与课程\IELTS\ielts-daily-lab
 git remote set-url origin https://github.com/zhangqigem-art/ielts-daily-lab.git
 git push -u origin main
 ```

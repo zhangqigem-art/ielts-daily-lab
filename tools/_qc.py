@@ -9,7 +9,7 @@ import fitz
 
 sys.stdout.reconfigure(encoding="utf-8")
 day = sys.argv[1] if len(sys.argv) > 1 else "day08"
-p = rf"D:\笔记\IELTS\ielts-daily-lab\{day}"
+p = rf"D:\笔记\02_学习与课程\IELTS\ielts-daily-lab\{day}"
 pdf = fitz.open(os.path.join(p, "lesson_bilingual.pdf"))
 print("pages", pdf.page_count)
 
