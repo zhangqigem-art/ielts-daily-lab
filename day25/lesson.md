@@ -9,7 +9,7 @@
 <!-- article-start -->
 ### A
 
-On a clear night the sky looks empty, but low Earth orbit is a working neighbourhood. About eleven thousand active satellites circle the planet, alongside some thirty-six thousand pieces of debris large enough to be tracked and perhaps a million fragments between one and ten centimetres across. The numbers rose steeply after 2007, when a Chinese missile test destroyed an old satellite, and again in 2009, when a derelict Russian craft and a working American communications satellite collided. That crash was the first accidental collision between two operational satellites; it produced more than two thousand tracked fragments. In 1978 Donald Kessler warned that such collisions could cascade until some orbits became unusable. His name is now attached to the process.
+On a clear night the sky looks empty, but low Earth orbit is a working neighbourhood. About eleven thousand active satellites circle the planet, alongside some thirty-six thousand pieces of debris large enough to be tracked and perhaps a million fragments between one and ten centimetres across. The numbers rose steeply after 2007, when a Chinese missile test destroyed an old satellite, and again in 2009, when a derelict Russian craft and a working American communications satellite collided. That crash was the first accidental collision between two intact satellites; it produced more than two thousand tracked fragments. In 1978 Donald Kessler warned that such collisions could cascade until some orbits became unusable. His name is now attached to the process.
 
 ### B
 
@@ -67,7 +67,7 @@ Write **TRUE** if the statement agrees with the information, **FALSE** if the st
 
 | 题 | 陈述 |
 |---|---|
-| 9 | The 2009 collision was the first accidental crash between two operational satellites. |
+| 9 | The 2009 collision was the first accidental crash between two intact satellites. |
 | 10 | Radar currently tracks nearly every fragment larger than one centimetre. |
 | 11 | Astronauts on the International Space Station have been injured by debris. |
 | 12 | All space-faring countries now follow the twenty-five-year removal guideline. |
@@ -104,7 +104,7 @@ Write **TRUE** if the statement agrees with the information, **FALSE** if the st
 
 | 题 | 答案 | 定位 | 解析 |
 |---|---|---|---|
-| 9 | **TRUE** | A 段 *That crash was the first accidental collision between two operational satellites* | 原文明确是两颗在运行卫星之间的首次意外碰撞，与题干一致。 |
+| 9 | **TRUE** | A 段 *That crash was the first accidental collision between two intact satellites* | 原文明确是两颗完整卫星之间的首次意外碰撞，与题干一致；注意其中一颗已退役，故不能改成“两颗在运行卫星”。 |
 | 10 | **FALSE** | C 段 *Military radar can follow objects larger than about ten centimetres … a fragment a centimetre across is rarely seen* | 雷达能追踪约 10 厘米以上，1 厘米碎片"很少被看到"，与题干"几乎每一个 1 厘米以上碎片"矛盾。 |
 | 11 | **NOT GIVEN** | B 段 *the International Space Station carries astronauts through the same altitude* | 原文只提国际空间站有宇航员、存在风险，没有提宇航员已因碎片受伤；属于无信息。 |
 | 12 | **FALSE** | D 段 *Many spacecraft still fail to comply* | 原文明确说许多航天器仍未遵守，题干 `All ... now follow` 与之矛盾。 |
@@ -120,7 +120,7 @@ Write **TRUE** if the statement agrees with the information, **FALSE** if the st
 - **debris** /ˈdebriː/ n. 碎片、残骸 — *Some thirty-six thousand pieces of debris are large enough to be tracked.*
 - **orbit** /ˈɔːbɪt/ n. 轨道 — *Low Earth orbit is a working neighbourhood.*
 - **fragment** /ˈfræɡmənt/ n. 碎片 — *A fragment the size of a marble can disable a spacecraft.*
-- **collision** /kəˈlɪʒn/ n. 碰撞 — *That crash was the first accidental collision between two operational satellites.*
+- **collision** /kəˈlɪʒn/ n. 碰撞 — *That crash was the first accidental collision between two intact satellites.*
 - **cascade** /kæˈskeɪd/ v. 连锁发生 — *Such collisions could cascade until some orbits became unusable.*
 - **shielding** /ˈʃiːldɪŋ/ n. 屏蔽、防护层 — *Because fragments come from many directions, shielding cannot cover every approach.*
 - **conjunction** /kənˈdʒʌŋkʃn/ n. 交会、靠近 — *Operators receive conjunction warnings.*
