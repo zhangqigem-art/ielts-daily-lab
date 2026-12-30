@@ -11,7 +11,7 @@ lesson.md ─┬─► make_audio.py ─► audio/*.mp3        三轨：正常�
 translation.md ─────────────┘                    只写中文，英文从 lesson.md 取
 ```
 
-> **当前进度**：Day 01–25 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 26–30 按第三节课程表逐日生成。
+> **当前进度**：Day 01–26 已交付（每天 5–6 页 PDF、三轨音频、学习页齐备）。Day 27–30 按第三节课程表逐日生成。
 
 ---
 
@@ -126,6 +126,7 @@ python "$p\tools\make_pdf.py"   "$p\day03\lesson.md"
 | 23 | The Drop That Does More | 640 | 3:55 | 4:36 | 1:25 | 5 页 |
 | 24 | Where the Old Phones Go | 656 | 4:10 | 4:54 | 1:27 | 5 页 |
 | 25 | The Junkyard Above Us | 624 | 3:54 | 4:35 | 1:24 | 5 页 |
+| 26 | The Memory of a Lie | 639 | 3:58 | 4:40 | 1:26 | 5 页 |
 
 ### 30 天之后怎么接着排
 
